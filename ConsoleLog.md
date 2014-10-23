@@ -1,0 +1,18 @@
+### console.log()
+
+We’ll use node’s <a href="http://nodejs.org/api/stdio.html" target="_blank">console object</a> a lot to print output to the command-line, it looks like this:
+
+
+```javascript
+#!/usr/bin/env node
+
+console.log("Welcome to our awesome node app!"); // prints: Welcome to our awesome node app!
+```
+
+If you ran this in the node <a href="http://nodejs.org/api/repl.html" target="_blank">REPL</a> or in an app you’ll see printed to the command line, “Welcome to our awesome node app!”.
+
+When we use `console.log()`, we are actually executing a [function](https://github.com/OperationSpark/javascript-wiki/wiki/Functions) called `log` on the `console` object.  When ever you see a function name followed by parenthesis, like, `someFunctionName()`, we are actually invoking or calling that function.  The log function takes an Object and will print some evaluated version of that Object.
+
+Printing stuff allows us not only to give feedback to ourselves or users, but also comes in handy as a debugging tool while writing an app.  This process of printing values for debugging is called introspection.
+
+&copy; John Fraboni 2014

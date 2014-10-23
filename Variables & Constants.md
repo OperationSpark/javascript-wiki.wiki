@@ -1,0 +1,127 @@
+### Variables & Constants
+
+#### Declaration
+
+```javascript
+/*
+ * declare a variable called "name" and 
+ * assign to it the String value of "John"
+ */ 
+var name = "John";
+
+/*
+ * or within one statement, declare multiple variables
+ */ 
+var
+	nameFirst = "Jack",
+	nameLast = "Jones"
+	;
+
+/*
+ * declare a constant, the value of which cannot be changed
+ */
+const birthPlace = "Timbuktu";
+```
+
+Technically speaking, variables and constants are pointers to locations in memory where we've stored  values.
+
+When the JavaScript interpreter executes or runs a program, we can ask it at runtime to store a value by a name we provide, and by this, we can look up this value by its name to use at a later time.
+
+Variables are so called because we can change the values to which they point.  By contrast, the value of a constant can never change once assigned.
+
+Contextually, you will come to understand when to use either a variable or constant.  For example, while a person's birth date is constant, their age is not:
+
+```javascript
+const birthDate = new Date(1987, 03, 07);
+var age = 27;
+```
+
+###Variables
+
+Image I ask you, “Could you please hold this money in your pocket?”, and then I gave you some amount of money, which you place in your pocket.  In this example, “money” is the name of the variable, and the “amount of money” is the value of that variable.  Again, they are called variables because the value they point to can change, or vary - for example, if your pocket has a hole in it, the amount of money may not stay the same for very long.
+
+```javascript
+var money = 10.00;
+money -= 1.00;
+console.log(money); // prints 9
+```
+
+When we create variables, we use the **var** keyword to denote we are creating a variable, and often we assign a value to it at declaration, but not always, we may also declare the variable but not initialize it with any value, which means the container is created, but has no value, that is, it is undefined:
+
+```javascript
+var money;
+console.log(money); // prints undefined
+```
+
+As best practice, it is often better to initialize variables at declaration, if you can.  Consider this example:
+
+```javascript
+var total = 0;
+for (index in shoppingCart) {
+	total += shoppingCart[index].total;
+}
+console.log(total); // prints the total value of all items in the shoppingCart, and if none, prints 0
+```
+
+By initializing `total` to `0`, _if_ there's no items in the shoppingCart, the value of total will default to zero, and therefore be immediately usable without having to check if it's defined.  Use best practices where you can!
+
+###Constants
+
+When we create constants, we use the keyword _const_ and assign a value to it immediately:
+
+```javascript
+const birthPlace = "Timbuktu";
+console.log(birthPlace); // prints Timbuktu
+```
+
+In the Node REPL, after initializing the constant birthPlace, if you tried to change the value, nothing would happen because once set, the value of a constant cannot change:
+
+```javascript
+const birthPlace = "Timbuktu";
+console.log(birthPlace); // prints Timbuktu
+
+birthPlace = "North Bay";
+console.log(birthPlace); // prints Timbuktu
+```
+
+Constants are forever, while in scope!
+
+###let
+
+Beginning with JavaScript 1.7, the _let_ keyword allows us to declare a block scope local variable, optionally initializing it to a value. Used inside a block, _let_ limits the variable's scope to that block. <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let" target="_blank">See more on using the let here...</a>
+
+###Point to Any Type
+
+Variables and constants can hold any type value, or any type of data - <a href="http://www.w3schools.com/js/js_datatypes.asp" target="_blank">the possible datatypes in JavaScript</a> are:
+
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String" target="_blank">String</a>
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number" target="_blank">Number</a>
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean" target="_blank">Boolean</a>
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date" target="_blank">Date</a>
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array" target="_blank">Array</a>
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object" target="_blank">Object</a>
+
+And while we're at it, variables and constants can also point to these types:
+
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function" target="_blank">Function</a>
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp" target="_blank">RegEx</a>
+
+Variables and constants can also point to custom objects that YOU create!
+
+Finally, note that JavaScript is a <a href="http://en.wikipedia.org/wiki/Dynamic_programming_language" target="_blank">dynamic language</a> and by default not statically typed, lacking compile-time ensurance of type safety preventing type conversion errors:
+
+> "...static typing means that programs are checked before being executed, and a program might be rejected before it starts. Dynamic typing means that the types of values are checked during execution, and a poorly typed operation might cause the program to halt or otherwise signal an error at run time. A primary reason for static typing is to rule out programs that might have such "dynamic type errors". - [Norman Ramsey](http://stackoverflow.com/questions/2690544/what-is-the-difference-between-a-strongly-typed-language-and-a-statically-typed)
+
+What this means is that we can, for example, assign a the value variable to be a String and later assign to the same variable a value of a different type, like a Boolean, and the program will not crash:
+
+```javascript
+var something = "It's a String";
+console.log(something); // prints "It's a String"
+
+something = true;
+console.log(something); // prints true
+```
+
+This means, of course, that you must know what you're assigning to your variables such that you don't experience unexpected results.  Be vigilant!
+
+&copy; John Fraboni 2014

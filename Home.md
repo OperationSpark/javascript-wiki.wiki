@@ -1,1 +1,25 @@
-Welcome to the Operation Spark Javascript-wiki wiki!
+Right then, we're on about writing apps in JavaScript and Node.js.
+
+We wanna use industrial tools as much as possible for our learning environment, so, to begin with, that means access to <a href="http://en.wikipedia.org/wiki/File_system" target="_blank">the file system</a>, <a href="http://en.wikipedia.org/wiki/Text_editor" target="_blank">a text editor</a>, and  <a href="http://en.wikipedia.org/wiki/Command-line_interface" target="_blank">the command-line</a>.
+
+Later, you may want to switch to using an <a href="http://en.wikipedia.org/wiki/Integrated_development_environment" target="_blank">IDE</a> like WebStorm, but best to start out writing simple CLI apps that you can script easily in a text editor and execute and debug right in the terminal.
+
+I'm really blown away with this website:
+
+http://runnable.com/
+
+All of the tools we need to write apps - the file system, a text editor and a terminal, are all right there.  I'd suggest signing up at runnable.com and try creating some node.js apps.  You can create many other types of apps too.  The really cool thing is that your work is stored in the cloud, and with access to a terminal, you can even version your projects on bitbucket or github!  Very cool!
+
+Here's some topics we think you should peruse:
+
+* [JavaScript](https://github.com/OperationSpark/javascript-wiki/wiki/JavaScript)
+* [Writing Apps](https://github.com/OperationSpark/javascript-wiki/wiki/WritingApps)
+* [The Command Line](https://github.com/OperationSpark/javascript-wiki/wiki/Command-Line-Crash-Course)
+* [Shebang](https://github.com/OperationSpark/javascript-wiki/wiki/Shebang)
+* [console.log()](https://github.com/OperationSpark/javascript-wiki/wiki/ConsoleLog)
+* [Objects](https://github.com/OperationSpark/javascript-wiki/wiki/Objects)
+* [Variables & Constants](https://github.com/OperationSpark/javascript-wiki/wiki/Variables-&-Constants)
+* [Datatypes](https://github.com/OperationSpark/javascript-wiki/wiki/Datatypes)
+* [Functions](https://github.com/OperationSpark/javascript-wiki/wiki/Functions)
+
+&copy; John Fraboni 2014
