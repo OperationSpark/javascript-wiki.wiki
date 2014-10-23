@@ -4,11 +4,13 @@ We wanna use industrial tools as much as possible for our learning environment, 
 
 Later, you may want to switch to using an <a href="http://en.wikipedia.org/wiki/Integrated_development_environment" target="_blank">IDE</a> like WebStorm, but best to start out writing simple CLI apps that you can script easily in a text editor and execute and debug right in the terminal.
 
-I'm really blown away with this website:
+Cloud9 is our favourite virtual workspace for coding:
 
-http://runnable.com/
+https://c9.io/
 
-All of the tools we need to write apps - the file system, a text editor and a terminal, are all right there.  I'd suggest signing up at runnable.com and try creating some node.js apps.  You can create many other types of apps too.  The really cool thing is that your work is stored in the cloud, and with access to a terminal, you can even version your projects on bitbucket or github!  Very cool!
+It's a very powerful platform - the only drawback is that you're working across the network, and sometimes packet loss can occur, causing strangeness.
+
+All of the tools we need to write apps - the file system, a text editor and a bash terminal, are all right there.  I'd suggest signing up at Cloud9 and try creating some node.js apps.  You can create many other types of apps too.  The really cool thing is that your work is stored in the cloud, and with access to a terminal, you can even integrate and version your projects on bitbucket or github!  Very cool!
 
 Here's some topics we think you should peruse:
 
