@@ -21,5 +21,21 @@ Here's some topics we think you should peruse:
 * [Variables & Constants](https://github.com/OperationSpark/javascript-wiki/wiki/Variables-&-Constants)
 * [Datatypes](https://github.com/OperationSpark/javascript-wiki/wiki/Datatypes)
 * [Functions](https://github.com/OperationSpark/javascript-wiki/wiki/Functions)
+* [Control-Flow](https://github.com/OperationSpark/javascript-wiki/wiki/Control-Flow)
+* [if, else and else if](https://github.com/OperationSpark/javascript-wiki/wiki/If-Else)
+* [Switch](https://github.com/OperationSpark/javascript-wiki/wiki/Switch)
+* [Loops](https://github.com/OperationSpark/javascript-wiki/wiki/Loops)
+* [All Things Strings](https://github.com/OperationSpark/javascript-wiki/wiki/All-Things-Strings)
+* [Exceptions](https://github.com/OperationSpark/javascript-wiki/wiki/Exceptions)
+* [Try-Catch](https://github.com/OperationSpark/javascript-wiki/wiki/Try-Catch)
+* [Dates](https://github.com/OperationSpark/javascript-wiki/wiki/Dates)
+* [RegEx](https://github.com/OperationSpark/javascript-wiki/wiki/RegEx)
+
+
+
+
+
+
+
 
 &copy; John Fraboni 2014
