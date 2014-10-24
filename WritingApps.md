@@ -39,4 +39,4 @@ The more specific we need an Object to be, the more we need to describe it for t
 For everything we need our application to do, we build types of objects that can do specific things, and interacting together, these objects are our application.
 
 
-&copy; John Fraboni 2014
+&copy; 2014-2015 Operation Spark

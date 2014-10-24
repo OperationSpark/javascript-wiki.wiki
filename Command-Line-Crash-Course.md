@@ -20,4 +20,4 @@ One of the most powerful features of the Internet is that others have shared the
 
 <a href="http://cli.learncodethehardway.org/book/" target="_blank">Command-line Lessons</a>
 
-&copy; John Fraboni 2014
+&copy; 2014-2015 Operation Spark

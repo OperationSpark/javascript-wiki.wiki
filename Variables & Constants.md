@@ -124,4 +124,4 @@ console.log(something); // prints true
 
 This means, of course, that you must know what you're assigning to your variables such that you don't experience unexpected results.  Be vigilant!
 
-&copy; John Fraboni 2014
+&copy; 2014-2015 Operation Spark

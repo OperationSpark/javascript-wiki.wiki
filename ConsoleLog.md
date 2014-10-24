@@ -15,4 +15,4 @@ When we use `console.log()`, we are actually executing a [function](https://gith
 
 Printing stuff allows us not only to give feedback to ourselves or users, but also comes in handy as a debugging tool while writing an app.  This process of printing values for debugging is called introspection.
 
-&copy; John Fraboni 2014
+&copy; 2014-2015 Operation Spark

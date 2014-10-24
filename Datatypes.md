@@ -16,4 +16,4 @@ And... we'll argue that a function is also a datatype, but dynamic in nature in 
 
 They can also hold custom objects that YOU create!
 
-&copy; John Fraboni 2014
+&copy; 2014-2015 Operation Spark

@@ -34,10 +34,4 @@ Here's some topics we think you should peruse:
 * [RegEx](https://github.com/OperationSpark/javascript-wiki/wiki/RegEx)
 
 
-
-
-
-
-
-
-&copy; John Fraboni 2014
+&copy; 2014-2015 Operation Spark

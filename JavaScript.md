@@ -17,3 +17,5 @@ Here's a few important links within the Mozilla documentation:
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank">A JavaScript Guide</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference" target="_blank">JavaScript API Documentation</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Glossary" target="_blank">Glossary of Terms</a>
+
+&copy; 2014-2015 Operation Spark

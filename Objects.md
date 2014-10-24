@@ -88,4 +88,4 @@ There's a couple of important things to note here:
 
 Excellent, our call to `person.sayHello();` printed "Hello, my name is Jack Jones, I live in New Orleans"!
 
-&copy; John Fraboni 2014
+&copy; 2014-2015 Operation Spark

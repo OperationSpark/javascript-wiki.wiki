@@ -18,4 +18,4 @@ On Unix like operating systems, this is called a Shebang, and is a sequence of c
 
 We've included the Node.js Shebang at the top of all our simple node lessons, so you don't have to type it now.
 
-© John Fraboni 2014
+&copy; 2014-2015 Operation Spark
