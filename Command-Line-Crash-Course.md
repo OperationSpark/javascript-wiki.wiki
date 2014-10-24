@@ -1,4 +1,4 @@
-The <a href="http://en.wikipedia.org/wiki/Command-line_interface" target="_blank">the command-line</a> is a powerful tool for interacting with computers, and until the advent of <a href="http://en.wikipedia.org/wiki/Graphical_user_interface" target="_blank">GUI</a> based operating systems, like Windows or Mac OS, the command-line was the primary tool for controlling computers.
+<a href="http://en.wikipedia.org/wiki/Command-line_interface" target="_blank">The command-line</a> is a powerful tool for interacting with computers, and until the advent of <a href="http://en.wikipedia.org/wiki/Graphical_user_interface" target="_blank">GUI</a> based operating systems, like Windows or Mac OS, the command-line was the primary tool for controlling computers.
 
 People often use the terms _terminal_, _shell_, and sometimes even _prompt_ to mean, the command-line.  They are synonyms, if you hear or read, _go to the terminal_, or, _open a shell_, that is to say, go to your terminal.
 
