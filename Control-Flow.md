@@ -1,6 +1,8 @@
 In a programming paradigm, we control the flow of an application by asking the runtime to make decisions based on whether a condition is true or false.
 
-Essentially, we ask the interpreter to evaluate an expression that boils down to a Boolean value, true or false.  And these expressions can be complex, too.  The path of execution, that is, what portion of code is executed, can be decided based on the result of the evaluation.  We have certain control-flow constructs in JavaScript that help us do just this, and they are combinations of `if` and `else` statements, as well as `switch` statements:
+Essentially, we ask the interpreter to evaluate an expression that boils down to a Boolean value, true or false.  And these expressions can be complex, too.  The path of execution, that is, what portion of code is executed, can be decided based on the result of the evaluation.
+
+In JavaScript, we have certain control-flow constructs that help us do just this, control what code is executed and what is code not.  They are combinations of `if` and `else` statements, `while` and `do-while` statements, as well as `switch` statements:
 
 ```javascript
 var isTrue = true;
@@ -51,7 +53,24 @@ switch (input) {
         console.log('The input was unexpected');
         break;
 }
-```
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch" target="_blank">More on the if, else, and else-if statements</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch" target="_blank">More on the switch statement</a>
+// while : while x is greater than 0, the body of the while loop will execute //
+var x = 5;
+while (x > 0) {
+    console.log(x);
+    x--;
+}
+
+// do while : while i is less than 5, body of the do-while loop will execute //
+var i = 0;
+do {
+    console.log(i);
+    i += 1;
+} while (i < 5);
+```
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else" target="_blank">More on the if, else, and else-if statements</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch" target="_blank">More on the switch statement</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while" target="_blank">More on the while statement</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while" target="_blank">More on the do-while statement</a></li>
+</ul>
