@@ -20,6 +20,7 @@ Here's some topics we think you should peruse:
 * [The File System](https://github.com/OperationSpark/javascript-wiki/wiki/The-File-System)
 * [Shebang](https://github.com/OperationSpark/javascript-wiki/wiki/Shebang)
 * [console.log()](https://github.com/OperationSpark/javascript-wiki/wiki/ConsoleLog)
+* [Debugging](https://github.com/OperationSpark/javascript-wiki/wiki/Debugging)
 * [Objects](https://github.com/OperationSpark/javascript-wiki/wiki/Objects)
 * [Variables & Constants](https://github.com/OperationSpark/javascript-wiki/wiki/Variables-&-Constants)
 * [Datatypes](https://github.com/OperationSpark/javascript-wiki/wiki/Datatypes)
