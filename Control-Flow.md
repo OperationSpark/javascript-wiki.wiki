@@ -65,7 +65,7 @@ while (x > 0) {
 var i = 0;
 do {
     console.log(i);
-    i += 1;
+    i++;
 } while (i < 5);
 ```
 <ul>
