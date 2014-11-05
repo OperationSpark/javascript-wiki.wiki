@@ -1,4 +1,8 @@
-### Functions
+You should understand [Variables](Variables & Constants)
+
+## Functions
+
+A function is some code that is grouped together. It can be many lines of code or it can be zero. 
 
 #### Declaration
 
