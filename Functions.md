@@ -1,34 +1,48 @@
 You should understand [Variables](Variables & Constants)
 
-## Functions
-
 A function is any amount of code that is grouped together. You can use a variable to reference that code and in the future run it just by "invoking" that variable.
 
-## Declaration
+## Syntax
 
 ```javascript
-// this is a named function; it's similar to assigning the function to a variable named add, see below
-function add(a, b)
-{
-	return a + b;
-}
-console.log(add(1, 1)); // prints 2
-
-// or, they can be assigned to a variable:
-var subtract = function(a, b)
-{
-	return a - b;
+// This is a function that will print out hi to the console
+var sayHi = function() {
+    console.log("Hi there everyone");
 }
 
-console.log(subtract(2, 1)); // prints 1
+// You can invoke it like this (there are several other ways to invoke it too)
+sayHi();
 
-// because are first-class objects, they can be passed around like objects, we can even do:
-var operation = subtract;
-console.log(operation(2, 1)); // prints 1
+// you can pass parameters into a function and it can be as many lines as you want (though fewer is better)
+var sayHiInformally = function(firstName) {
+    var message = "Whats up " + firstName + " we're both cool.";
+    console.log(message);
+}
 
-// see what we did there?
-operation = add;
-console.log(operation(1, 1)); // prints 2
+// You can invoke functions from inside other functions and functions can return values!
+var getSalutation = function(firstName) {
+    if(firstName == "David") {
+        return "Mr.";
+    }
+    if(firstName == "John") {
+        return "Mr.";
+    }
+    return "Mrs."; //Otherwise return Mrs
+}
+var sayHiFormally = function(firstName) {
+    var message = "Greetings " + getSalutation(firstName) + " " + firstName;
+    console.log(message);
+}
+
+sayHiFormally("John");    //will print "Greetings Mr. John"
+sayHiFormally("Johanna"); //will print "Greetings Mrs. Johanna"
+
+// A function declared this way (named function) will be visible everywhere in its scope
+function superFormalHi(firstName) {
+    console.log("Pleasure to meet you " + getSalutation(firstName) + " " + firstName);
+}
+// This can be invoked like normal
+superFormalHi("Donna");
 ```
 
 Functions are a group of statements executed one after another within their own subprogram - think of them like a program within a program.  A function can have parameters, that is, when you define a function, you can specify a required list inputs.  Importantly, they can also define a return value.  In JavaScript, essentially everything is an object, and same goes for functions, and because of this they are deemed "first-class-objects", so they can be stored in variables, passed as arguments to other functions, created within functions, and returned from functions.
