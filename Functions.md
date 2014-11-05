@@ -2,9 +2,9 @@ You should understand [Variables](Variables & Constants)
 
 ## Functions
 
-A function is some code that is grouped together. It can be many lines of code or it can be zero. 
+A function is any amount of code that is grouped together. You can use a variable to reference that code and in the future run it just by "invoking" that variable.
 
-#### Declaration
+## Declaration
 
 ```javascript
 // this is a named function; it's similar to assigning the function to a variable named add, see below
