@@ -112,7 +112,26 @@ As you might intuitively suspect, this will print
 
 This is because **variables created inside of a function exist only inside of that function**. This is called **function scope** and is one of the most important concepts in javascript. It also means that you get results like this
 
-<a class="jsbin-embed" href="http://jsbin.com/haruhivimo/1/embed?js,console">Function Scope Example</a>
+<a class="jsbin-embed" href="http://jsbin.com/haruhivimo/1/embed?js,console">Runnable Function Scope Example</a>
+```javascript
+var doStuff = function(){
+    var informal = "Hi";
+
+    var sayHi = function() {
+        var formal = "Hello";
+        console.log(informal); // prints "Hi"
+    }
+
+    sayHi();
+    console.log(informal);// prints "Hi"
+    console.log(formal); // ReferenceError - formal does not exist
+}
+doStuff();
+```
+
+Again, this should make intuitive sense. Inside of `sayHi` we can refer to the `informal` variable because both `informal` and the body of `sayHi` are inside the `doStuff` function. However, since the `formal` variable is inside of `sayHi` and the `console.log(formal)` line is not, we get an error.
+
+When in doubt, just look up through the levels of indentation. If you want to know if a variable is visible to a particular line of code, tilt your head to the left and imagine the code is a landscape. Can you get from that line to the variable without climbing downhill?
 
 ### Global Scope
 
@@ -251,4 +270,3 @@ In this example, x is visible inside the function doSomething when it is exeecut
 
 
 &copy; 2014-2015 Operation Spark
-<script src="http://static.jsbin.com/js/embed.js"></script>
