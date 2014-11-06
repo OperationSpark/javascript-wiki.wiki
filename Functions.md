@@ -133,6 +133,12 @@ Again, this should make intuitive sense. Inside of `sayHi` we can refer to the `
 
 When in doubt, just look up through the levels of indentation. If you want to know if a variable is visible to a particular line of code, tilt your head to the left and imagine the code is a landscape. Can you get from that line to the variable without climbing downhill?
 
+![Rotate code and picture as landscape](https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/assets/functions/rotate_code.png)
+
+Consider the usage of the `informal` variable on line 6 above. Where is the declaration of `informal` that this relates to? Well start at line 6 and start climbing in both directions, never move downhill - jump over any canyons. The first `var informal` you encounter is the declaration.
+
+Notice that this is why the reference to the `formal` variable on line 11 results in an error - movin upwards we enver encounter a `var formal`!
+
 ### Global Scope
 
 ### Immediately Invoked Functions
