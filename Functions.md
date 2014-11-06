@@ -89,9 +89,30 @@ This concept is incredibly important to oganizing code. In fact, it turns out th
 
 But first let's talk about some of the aspects of functions.
 
-## Functions Are Objects
-
 ## Function Scope
+
+Consider the following code
+
+```javascript
+var greeting = "What's Up";
+
+var sayHi = function() {
+    var greeting = "Hi";
+    console.log(greeting);
+}
+
+sayHi();
+console.log(greeting);
+```
+
+As you might intuitively suspect, this will print
+
+    Hi
+    What's Up
+
+This is because **variables created inside of a function exist only inside of that function**. This is called **function scope** and is one of the most important concepts in javascript. It also means that you get results like this
+
+<a class="jsbin-embed" href="http://jsbin.com/haruhivimo/1/embed?js,console">Function Scope Example</a>
 
 ### Global Scope
 
@@ -105,9 +126,27 @@ But first let's talk about some of the aspects of functions.
 
 ## Advanced Concepts
 
+### Functions Are Objects
+
+You should understand [Objects](Objects)
+
+Like most things in javascript, functions are objects. That means that they can have properties and methods! ![function with properties](http://content.screencast.com/users/togakangaroo/folders/Jing/media/4f478bf9-f38d-4b21-b161-e6e09025975f/2014-11-05_2241.png).
+
+Therefore, like other objects, all functions have a `.toString`, and several other methods. They follow the same prototype inheritence rules as objects and can be used in the same way. 
+
+```javascript
+var x = function() {};
+x.firstName = "Fred";
+x.lastName = "Flintstone";
+```
+
+Most of the time this will be a curiousity and you will not need to use functions as objects. But there are some features that rely on the fact that they can be used in this way.
+
 ### `.call` and `.apply`
 
 ### `this` Context Parameter
+
+### Function Constructors
 
 ### Partial Application with `.bind`
 
@@ -212,3 +251,4 @@ In this example, x is visible inside the function doSomething when it is exeecut
 
 
 &copy; 2014-2015 Operation Spark
+<script src="http://static.jsbin.com/js/embed.js"></script>
