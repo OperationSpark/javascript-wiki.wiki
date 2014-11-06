@@ -45,6 +45,76 @@ function superFormalHi(firstName) {
 superFormalHi("Donna");
 ```
 
+## Why Functions?
+
+Suppose you have some code for driving the car to the store
+
+```javascript
+car.turnOnEngine();
+car.driveForward();
+
+if(stoplight1.isRed) {
+    car.stop();
+    car.waitForGreen(stoplight1);
+    car.driveForward();
+}
+
+car.turnLeft();
+car.driveForward();
+
+if(stoplight2.isRed) {
+    car.stop();
+    car.waitForGreen(stoplight2);
+    car.driveForward();
+}
+
+// ...
+```
+
+Notice what happens every time you hit a stoplight - you have to check if it's read, and if so stop and wait for green before continuing. And we have to do that at every single stoplight! What if there's ten stoplights on the way to the store? We can copy this code ten times of course. What if we later want to cautiously stop when the stoplight is yellow as well? Then we have to remember to change every...single...one. 
+
+So we write a quick function so that all of that code is in one place and easy to change in the future.
+
+    var handleStoplight = function(stoplight) {
+        if(stoplight.isRed) {
+            car.stop();
+            car.waitForGreen(stoplight2);
+            car.driveForward();
+        }
+    }
+
+we can now use it over and over again `handleStoplight(stoplight1);`, `handleStoplight(stoplight2);`, etc.`
+
+This concept is incredibly important to oganizing code. In fact, it turns out that functions are quite possible the most important concept in javascript. Just like simple atoms combine to make the complex objects around us, it turns out simple functions can be combined to make fantastically sophisticated programming structures.
+
+But first let's talk about some of the aspects of functions.
+
+## Functions Are Objects
+
+## Function Scope
+
+### Global Scope
+
+### Immediately Invoked Functions
+
+## Functions As Paramters
+
+## Named Functions (and Function Hoisting)
+
+## Functions That Return Functions
+
+## Advanced Concepts
+
+### `.call` and `.apply`
+
+### `this` Context Parameter
+
+### Partial Application with `.bind`
+
+### `arguments` 
+
+-------------------------------------  
+
 Functions are a group of statements executed one after another within their own subprogram - think of them like a program within a program.  A function can have parameters, that is, when you define a function, you can specify a required list inputs.  Importantly, they can also define a return value.  In JavaScript, essentially everything is an object, and same goes for functions, and because of this they are deemed "first-class-objects", so they can be stored in variables, passed as arguments to other functions, created within functions, and returned from functions.
 
 #### Named Functions
