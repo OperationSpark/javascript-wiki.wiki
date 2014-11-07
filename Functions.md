@@ -135,9 +135,9 @@ When in doubt, just look up through the levels of indentation. If you want to kn
 
 ![Rotate code and picture as landscape](https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/assets/functions/rotate_code.png)
 
-Consider the usage of the `informal` variable on line 6 above. Where is the declaration of `informal` that this relates to? Well start at line 6 and start climbing in both directions, never move downhill - jump over any canyons. The first `var informal` you encounter is the declaration.
+Consider the usage of the `informal` variable on line 6 above. Where is the declaration of `informal` that this relates to? Well start at line 6 and start climbing in both directions, never move downhill - jump over any canyons. The first `var informal` you encounter (on line 2) is the declaration.
 
-Notice that this is why the reference to the `formal` variable on line 11 results in an error - movin upwards we enver encounter a `var formal`!
+Notice that this is why the reference to the `formal` variable on line 11 results in an error - moving upwards we never encounter a `var formal`!
 
 ### Global Scope
 
