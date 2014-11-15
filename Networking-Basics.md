@@ -54,4 +54,4 @@ traceroute to google.com (64.233.185.139), 64 hops max, 52 byte packets
 11  64.233.185.139 (64.233.185.139)  377.557 ms
 ```
 
-This shows one possible route from my laptop to `google.com` using a total of 11 nodes. But if you run this command again, the route will potentially change to another one!
+This shows one possible route from my laptop to `google.com` using a total of 11 nodes. But if you run this command again, the route will potentially change to another one..
