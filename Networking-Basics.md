@@ -32,7 +32,7 @@ However, most likely, you will be connected to the internet using either a [ethe
 
 Data send on the internet is split in small packets and transmitted one by one. There is no centralized [routing](https://en.wikipedia.org/wiki/Routing) on the internet. That means that each packet that you send can be transmitted though a different path in the network and, thus, the machine that they are sent to may receive them in a different order or even not receive some of the packet at all.
 
-
+![Internet routing example](https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/internet-routing.png)
 
 This may sound weird but you have to remember that internet was first designed as a military network. At the time, the most important concern was to be resilient to nuclear blasts. By using this design, the inventors of internet made sure that if a nuclear bomb would blast some of the network nodes, it would still be possible to use the remaining nodes to communicate!
 
