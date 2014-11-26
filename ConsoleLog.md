@@ -1,4 +1,4 @@
-### console.log()
+### Logging in JavaScript and Node.js with console.log()
 
 We’ll use node’s <a href="http://nodejs.org/api/stdio.html" target="_blank">console object</a> a lot to print output to the command-line, it looks like this:
 
