@@ -14,6 +14,8 @@ When we use `console.log()`, we are actually executing a [function](https://gith
 
 Printing stuff allows us not only to give feedback to ourselves or users, but also comes in handy as a debugging tool while writing an app.  This process of printing values for debugging is called introspection.
 
+<a href="https://github.com/OperationSpark/logging/blob/master/README.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+
 <a href="https://docs.google.com/forms/d/1r-giSxysqmMqO36c9_cSKVPCqRRurtTdF-UoYEouGFM/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
 
 &copy; 2014-2015 Operation Spark
