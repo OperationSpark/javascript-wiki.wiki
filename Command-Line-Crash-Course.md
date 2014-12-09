@@ -1,5 +1,25 @@
 #The Command Line Interpreter
 
+**Table of Contents**
+
+- [The Original Handshake](#user-content-the-original-handshake)
+- [A Program That Runs Programs](#user-content-using-a-program-that-runs-programs)
+- [Nomencalture](#user-content-nomencalture)
+- [Textual Interface](#user-content-textual-interface)
+- [The Prompt](#user-content-the-prompt)
+- [Executing a Command](#user-content-executing-commands-where-the-fun-begins)
+- [Arguments](#user-content-arguments)
+- [Flags](#user-content-flags)
+- [Command Not Found](#user-content-command-not-found)
+- [Bash](#user-content-bash)
+- [Fixing Mistakes](#user-content-fixing-mistakes)
+- [Cursor Movement](#user-content-cursor-movement)
+- [Killing a Process](#user-content-killing-a-process)
+- [Command History](#user-content-command-history)
+- [The Power](#user-content-the-power)
+- [Opening a Terminal on Cloud9](#user-content-opening-a-terminal-on-cloud9)
+- [Opening a Terminal on Mac OS X](#user-content-using-a-terminal-on-mac)
+- [Opening a Terminal on Windows](#user-content-using-a-terminal-on-windows)
 
 
 ##The Original Handshake
@@ -58,7 +78,7 @@ Running the command like so:
 
 ##Flags
 
-Commands can optionally handle flags.  Denoted by the `-` prefix on a letter or word, flags can behave like switches: if passed, the switch is on, if not off, etc.  Again, the `ls` command can be executed with the `-a` flag, which includes _hidden_ files:
+Commands can optionally handle flags.  Denoted by the `-` prefix on a letter or word, flags can behave like switches: if passed, the switch is on, if not off, etc.  Again, the `ls` command can be executed with the `-a` flag, which means, include any _hidden_ files:
 
 ```
 jfraboni@shoutout:~/workspace (master) $ ls -a
@@ -131,7 +151,7 @@ On a Mac, using the `control` modifier key, we have access to several shortcuts 
 | `control-k` | : | Erase to the end of the line |
 | `control-y` | : | Paste the last deleted charater, word or line |
 
-###Cursor Movement
+##Cursor Movement
 
 | Command | | Action |
 | :--- | --- | :--- |
@@ -164,9 +184,9 @@ You can see the history of the commands you've executed by using the up and down
 | `control-p` | : | Shows the previous command excuted |
 | `control-n` | : | Shows the next command excuted, if any |
 
-##Still the Most Powerful Way to Interact with Unix-like Systems
+##The Power
 
-As you become proficient as a developer, you will find yourself using the command-line more and more to assist in your work, so it's best to get use to it at the outset.  In no time, you'll be controlling your computer like a pro.
+The terminal still offers the most powerful way to interact with Unix-like Systems.  As you become proficient as a developer, you will find yourself using the command-line more and more to assist in your work, so it's best to get use to it at the outset.  In no time, you'll be controlling your computer like a pro.
 
 While it may seem like clicking buttons or selecting menu options with your mouse is a more effective way of interacting with computers, for many reasons, the command-line is still offers more control.
 
@@ -206,7 +226,7 @@ We highly suggest installing <a href="http://www.iterm2.com/" target="_blank">iT
 
 On Windows, press the Windows button, then type `cmd` into the prompt dialogue, then hit return, this will launch the terminal on Windows.  The commands on Windows are often different from Unix-like systems, so keep that in mind.  If commands we discuss are not found on Windows, you can Google for solutions to installing <a href="http://gnuwin32.sourceforge.net/" target="_blank">GNU</a> equivalent for Windows.  Even if you're working on a Windows machine, the exercise below is meant to be completed in Cloud9, which uses an Ubuntu operating system, which is a Linux distribution, and by default uses a `bash` terminal.
 
-##Superuser
+##Be a Superuser
 
 Learning to use the command-line effectively can seem daunting when you're new at it.  All these phrases you type into this black window, some take input, how does anyone get good at this?  I find the best way to learn is to have a reason to learn, and you'll certainly have that reason as you progress in learning to write apps.
 
