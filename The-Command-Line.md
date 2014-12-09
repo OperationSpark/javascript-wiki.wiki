@@ -4,7 +4,7 @@
 - [What Is This Thing And How Do I Stop It?](#user-content-what-is-this-thing-and-how-do-i-stop-it)
  - [The Original Handshake](#user-content-the-original-handshake)
  - [A Program That Runs Programs](#user-content-a-program-that-runs-programs)
- - [The Programs the Program Runs](#user-content-the-programs-the program-runs)
+ - [The Programs the Program Runs](#user-content-the-programs-the-program-runs)
  - [Nomenclature](#user-content-nomenclature)
  - [Textual Interface](#user-content-textual-interface)
  - [The Prompt](#user-content-the-prompt)
