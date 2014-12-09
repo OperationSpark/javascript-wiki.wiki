@@ -1,11 +1,6 @@
-#The Command Line Interpreter
-
-<a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
-
-<a href="https://docs.google.com/forms/d/1_yuHa0c_OrihZDXik5iTbchmQYd7ylAycq2M5yuLZdE/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
-
 **Table of Contents**
 
+- [Code & Quiz](#user-content-code-&-quiz)
 - [What Is This Thing And How Do I Stop It?](#user-content-what-is-this-thing-and-how-do-i-stop-it)
  - [The Original Handshake](#user-content-the-original-handshake)
  - [A Program That Runs Programs](#user-content-a-program-that-runs-programs)
@@ -31,12 +26,20 @@
  - [Opening a Terminal on Windows](#user-content-opening-a-terminal-on-windows)
 - [More Learning Resources](#user-content-more-learning-resources)
 
+***
+
+##Code & Quiz
+
+<a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+
+<a href="https://docs.google.com/forms/d/1_yuHa0c_OrihZDXik5iTbchmQYd7ylAycq2M5yuLZdE/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
+
 ---
 ##What Is This Thing And How Do I Stop It?
 
 ###The Original Handshake
 
-<a href="http://en.wikipedia.org/wiki/Command-line_interface" target="_blank">The command-line interface</a> is a powerful tool for interacting with computers, and until the advent of <a href="http://en.wikipedia.org/wiki/Graphical_user_interface" target="_blank">GUI (Graphical User Interface)</a> based operating systems, like Windows or Mac OS, the command-line was the primary tool for controlling computers.
+<a href="http://en.wikipedia.org/wiki/Command-line_interface" target="_blank">The command-line interface</a> is a powerful text-only tool for interacting with computers, and until the advent of <a href="http://en.wikipedia.org/wiki/Graphical_user_interface" target="_blank">GUI (Graphical User Interface)</a> based operating systems, like Windows or Mac OS, the command-line was the primary tool for controlling computers.
 
 ###A Program That Runs Programs
 
