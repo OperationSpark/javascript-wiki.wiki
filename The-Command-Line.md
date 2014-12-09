@@ -7,6 +7,7 @@
  - [Nomenclature](#user-content-nomenclature)
  - [Textual Interface](#user-content-textual-interface)
  - [The Prompt](#user-content-the-prompt)
+ - [You Are Here](#user-content-you-are-here)
  - [Bash](#user-content-bash)
 - [The Executioner](#user-content-the-executioner)
  - [Executing a Command](#user-content-executing-commands)
@@ -14,9 +15,10 @@
  - [Flags](#user-content-flags)
  - [Command Not Found](#user-content-command-not-found)
 - [Practical Stuff](#user-content-practical-stuff)
- - [Fixing Mistakes](#user-content-fixing-mistakes)
  - [Cursor Movement](#user-content-cursor-movement)
+ - [Fixing Mistakes](#user-content-fixing-mistakes)
  - [Killing a Process](#user-content-killing-a-process)
+ - [Navigating the Filesystem](#user-content-navigating-the-filesystem)
  - [Command History](#user-content-command-history)
 - [Superpowers](#user-content-superpowers)
 - [Become a Superuser](#user-content-become-a-superuser)
@@ -77,6 +79,24 @@ The following image ends with even more information `(master)`, which is the git
 
 > When we say _focus_, we're talking about applications who's elements can receive the focus of input or control: sometimes you can _tab_ through focus, like on a web-form, and often times you can also _click-in_ to the element to give it the focus.  It can be a bit confusing in Cloud9 to remember to give the terminal focus, because when you're editing code, the text-editor has the focus, and often you'll need to switch between the two panes in the IDE.
 
+##You Are Here
+
+One thing that seems to confused newbies is the fact that when using a terminal, you're always executing your commands from _somewhere on the file system_.
+
+The idea that you're _inside a directory_ can be a source of confusion, probably because we're so use the the GUI version of _seeing_ the filesystem with folders and files, and we may not be use to the text representation of the filesystem as presented to us in the terminal.
+
+Try to get use to the concept that as you're executing commands, you're executing them from within whatever directory you are currently situated.
+
+Sometimes, you might need to move to another directory to execute a command that needs access to files expected to be in the `present working directory`.  To this end, navigating the filesystem on the command-line will be something you do often, and you'll see some examples of doing so, shorty.
+
+On Linux distributions, by default, when you start a terminal, you'll start in the user's home directory.
+
+As mentioned, by default, the prompt should show you the path to where you are in the filesystem.  In the image below, you'll see in blue, the file path stated in the prompt, it reads `~/workspace`.
+
+<img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/bash-prompt.png" alt="Code a little">
+
+The `~` symbol is a shorthand for the user's home directory.  On Linux, the home directory for a particular user shares the user's username, so if your user name is `jfraboni`, the full path to your home directory will be `/Users/jfraboni`.  That's alot to type, so thus the shorthand on Linux, `~`.
+
 ##Bash
 
 There are many types of command interpreters, and the one we'll be dealing with is _bash_ running on a Unix-like system.  Bash stands for <a href="http://en.wikipedia.org/wiki/Bash_%28Unix_shell%29" target="_black">_Bourne Again Shell_</a>, a play on the fact that it is a superlative version of an older command interpreter named for and written by a guy named Bourne.
@@ -92,7 +112,7 @@ This will expand and return the name of the shell you're using or path to the ex
 
 ###Executing Commands
 
-We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.
+We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.  If we're adding arguments and or flags, we must put a space between each discrete eletment of the command, that is, a space after the command name, a space between arguments, and a space between flags and their inputs, if any.
 
 The `ls` command stands for _list services_, and will print a list of all files and sub-directories within the current directory.  The `pwd` command stands for _present working directory_, which prints the path to your current directory.  Both `ls` and `pwd` are examples of commands that can be executed without arguments.
 
@@ -126,7 +146,7 @@ jfraboni@shoutout:~/workspace (master) $ ls -a
 ../  .c9/      .gitignore  bower.json  gulpfile.js  ionic.project  platforms/    scss/
 ```
 
-`ls` can be executed with the `-l` flag, meaning, show the long form, and will provide extra information on each file, such as permissions:
+`ls` can be executed with the `-l` flag, meaning, show the long form, and will provide extra information on each file, such as permissions, the owner of the file, last edited date.  Here's the details of a typical project:
 
 ```
 jfraboni@shoutout:~/workspace (master) $ ls -l
@@ -164,13 +184,23 @@ If the command we're trying to execute is installed on the system, the command-l
 
 ##Practical Stuff
 
+##Cursor Movement
+
+| Command | | Action |
+| :--- | --- | :--- |
+| `left-arrow` | : | Goes left, one character at a time |
+| `right-arrow` | : | Goes right, one character at a time |
+| `control-a` | : | Goes to the beginning of the line |
+| `control-e` | : | Goes to the end of the line |
+| `control-xx` | : | Toggle between start of line and current cursor position |
+
 ###Fixing Mistakes
 
 Nobody is a great typer, that's why it's not an Olympic sport - you'll make mistakes at the command-line often.
 
 Getting use to correcting yourself quickly should be one of the first things you learn:
 
-On a Mac, using the `control` modifier key, we have access to several shortcuts to improve our command-line input
+On a Mac, using the `control` modifier key, we have access to several shortcuts to improve our command-line input:
 
 | Command | | Action |
 | :--- | --- | :--- |
@@ -181,16 +211,6 @@ On a Mac, using the `control` modifier key, we have access to several shortcuts 
 | `control-h` | : | Erase the previous character forward, same as `delete` |
 | `control-k` | : | Erase to the end of the line |
 | `control-y` | : | Paste the last deleted character, word or line |
-
-##Cursor Movement
-
-| Command | | Action |
-| :--- | --- | :--- |
-| `left-arrow` | : | Goes left, one character at a time |
-| `right-arrow` | : | Goes right, one character at a time |
-| `control-a` | : | Goes to the beginning of the line |
-| `control-e` | : | Goes to the end of the line |
-| `control-xx` | : | Toggle between start of line and current cursor position |
 
 ##Killing a Process
 
@@ -205,6 +225,35 @@ To kill a process on Linux, we can ask the operating system to send our process 
 | `control-c` | : | Kills any running process |
 | `control-z` | : | Suspends any program |
 | `fg` | : | Foreground, will resume a suspending program |
+
+###Navigating the Filesystem
+
+As mentined above, when starting a terminal, by default you'll be in the user's home directory.
+
+To navigate on the filesystem, you'll be using the `cd` command, which stands for _change directory_
+
+`cd` is a command that requires an argument, which must be the path to directory to which you want to change.
+
+   cd ~/workspace
+
+Executing the above sequence will bring the user to the `Users/myuser/workspace` directory.
+
+You can up one directory by passing `..` to the cd directory:
+
+    jfraboni@shoutout:~/workspace (master) $ cd ..
+    jfraboni@shoutout:~ $
+
+After execuing `cd ..`, we can see we're now in the home (`~`) directory, and git branch notice, `(master)`, has been removed from the prompt because there's not git repository in the home directory.
+
+`cd -` will take us back to the previous directory.
+
+```
+jfraboni@shoutout:~ $ cd -
+/home/ubuntu/workspace
+jfraboni@shoutout:~/workspace (master) $ 
+```
+
+In this case on Cloud9, the ubuntu directory represents the home directory, as each Cloud9 workspace is spooled-up with it's own home directory, and a user can have multiple workspaces.
 
 ##Command History
 
