@@ -75,28 +75,30 @@ The following image ends with even more information `(master)`, which is the git
 
 > **TIP:** In Cloud9, you must always _click_ the terminal window-pane to give it the _focus_.  If the terminal does _not_ have the focus, the terminal cursor will be a non-filled outlined retangle, and not filled-in with the color black.
 
->When we say _focus_, we're talking about applications who's elements can receive the focus of input or control: sometimes you can _tab_ through focus, like on a web-form, and often times you can also _click-in_ to the element to give it the focus.  It can be a bit confusing in Cloud9 to remember to give the terminal focus, because when you're editing code, the text-editor has the focus, and often you'll need to switch between the two panes in the IDE.
+> When we say _focus_, we're talking about applications who's elements can receive the focus of input or control: sometimes you can _tab_ through focus, like on a web-form, and often times you can also _click-in_ to the element to give it the focus.  It can be a bit confusing in Cloud9 to remember to give the terminal focus, because when you're editing code, the text-editor has the focus, and often you'll need to switch between the two panes in the IDE.
 
 ##Bash
 
-There are many types of command interpreters, and the one we'll be dealing with is _bash_ running on a Unix-like system.  Bash stands for _Bourne Again Shell_, a play on the fact that it is a superlative version of an older command interpreter named for and written by a guy named Bourne.
+There are many types of command interpreters, and the one we'll be dealing with is _bash_ running on a Unix-like system.  Bash stands for <a href="http://en.wikipedia.org/wiki/Bash_%28Unix_shell%29" target="_black">_Bourne Again Shell_</a>, a play on the fact that it is a superlative version of an older command interpreter named for and written by a guy named Bourne.
 
 **TIP:** If you want to know which command interpreter you're running, type the following command at the prompt:
     
     myuser@myproject:~/workspace (master) $ echo $0
     bash
     
-This will expand and return the name or path to the executable.
+This will expand and return the name of the shell you're using or path to the executable of the shell.
 
 ##The Executioner
 
 ###Executing Commands
 
-We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.  The `ls` command stands for _list services_, and will print a list of all files and subdirectories within the current directory.  The `pwd` command stands for _present working directory`, which prints the path to your current directory.
+We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.
+
+The `ls` command stands for _list services_, and will print a list of all files and sub-directories within the current directory.  The `pwd` command stands for _present working directory`, which prints the path to your current directory.  Both `ls` and `pwd` are examples of commands that can be executed without arguments.
 
     $ find / -name foo
 
-In example above, the command is `find`, and we're passing in the first argument of `/`, which here means _start the search from the root directory_, then we're passing the `-name` flag with a value of `foo`, which specifies the name on which to perform the search.
+In example above, the command is `find` (a command to search the filesystem for files), and we're passing in the first argument of `/` (which here means _start the search from the root directory_), then we're passing the `-name` flag with a value of `foo` (which specifies the name on which to perform the search for files).
 
 ###Arguments
 
