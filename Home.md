@@ -16,7 +16,7 @@ Here's some topics we think you should peruse:
 
 * [JavaScript](https://github.com/OperationSpark/javascript-wiki/wiki/JavaScript)
 * [Writing Apps](https://github.com/OperationSpark/javascript-wiki/wiki/WritingApps)
-* [The Command Line](https://github.com/OperationSpark/javascript-wiki/wiki/Command-Line-Crash-Course)
+* [The Command Line](https://github.com/OperationSpark/javascript-wiki/wiki/The-Command-Line)
 * [The File System](https://github.com/OperationSpark/javascript-wiki/wiki/The-File-System)
 * [Shebang](https://github.com/OperationSpark/javascript-wiki/wiki/Shebang)
 * [console.log()](https://github.com/OperationSpark/javascript-wiki/wiki/ConsoleLog)
