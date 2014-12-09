@@ -1,13 +1,5 @@
 #The Command Line Interpreter
 
-**Table of Contents**
-
-- [The Original Handshake](#user-content-the-original-handshake)
-- [A Program That Runs Programs](#user-content-using-a-program-that-runs-programs)
-- [Executing a Command]()
-- [Opening a Terminal on Cloud9](#user-content-opening-a-terminal-on-cloud9)
-- [Opening a Terminal on Mac OS X](#user-content-using-a-terminal-on-mac)
-- [Opening a Terminal on Windows](#user-content-using-a-terminal-on-windows)
 
 
 ##The Original Handshake
