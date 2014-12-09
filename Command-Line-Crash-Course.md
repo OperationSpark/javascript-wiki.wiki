@@ -14,7 +14,7 @@
  - [The Prompt](#user-content-the-prompt)
  - [Bash](#user-content-bash)
 - [The Executioner](#user-content-the-executioner)
- - [Executing a Command](#user-content-executing-commands-where-the-fun-begins)
+ - [Executing a Command](#user-content-executing-commands-:where-the-fun-begins)
  - [Arguments](#user-content-arguments)
  - [Flags](#user-content-flags)
  - [Command Not Found](#user-content-command-not-found)
