@@ -145,7 +145,7 @@ On a Mac, using the `control` modifier key, we have access to several shortcuts 
 | :--- | --- | :--- |
 | `control-a` | : | Goes to the beginning of the line |
 | `control-e` | : | Goes to the end of the line |
-| `control-xx` | : | Move between start of command line and current cursor position (and back again) |
+| `control-xx` | : | Toggle between start of line and current cursor position |
 
 ##Killing a Process
 
