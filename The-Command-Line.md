@@ -51,7 +51,7 @@ Falling into the second main part of an operating system, the command-line belon
 
 ###Nomenclature
 
-People often use the terms _terminal_, _shell_, and sometimes even _prompt_ to mean, the command-line.  These terms are synonyms, so if you hear or read, _go to the terminal_, or, _open a shell_, that is to say, go to your terminal.
+People often use the terms _terminal_, _shell_, and sometimes _prompt_ or _command prompt_, to mean, _the command-line interface_.  These terms are synonyms, so if you hear or read, _go to the prompt_, or, _open a shell_, that is to say, go to your terminal.
 
 ###Textual Interface
 
