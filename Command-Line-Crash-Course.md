@@ -3,8 +3,8 @@
 **Table of Contents**
 
 - [The Original Handshake](#user-content-the-original-handshake)
-- [A Program That Runs Programs](#user-content-using-a-program-that-runs-programs)
-- [Nomencalture](#user-content-nomencalture)
+- [A Program That Runs Programs](#user-content-a-program-that-runs-programs)
+- [Nomenclature](#user-content-nomenclature)
 - [Textual Interface](#user-content-textual-interface)
 - [The Prompt](#user-content-the-prompt)
 - [Executing a Command](#user-content-executing-commands-where-the-fun-begins)
@@ -20,7 +20,10 @@
 - [Opening a Terminal on Cloud9](#user-content-opening-a-terminal-on-cloud9)
 - [Opening a Terminal on Mac OS X](#user-content-using-a-terminal-on-mac)
 - [Opening a Terminal on Windows](#user-content-using-a-terminal-on-windows)
+- [Become a Superuser](#user-content-become-a-superuser)
+- [More Learning Resources](#user-content-more-learning-resources)
 
+---
 
 ##The Original Handshake
 
@@ -28,13 +31,13 @@
 
 ##A Program That Runs Programs
 
-What is the command-line?  The command-line itself is essentially a program, a command interepter, that on our behalf, executes other programs, often called `jobs`.  The executable program run by the command-line can be a utility or a server of some sort, or any number of applications.
+What is the command-line?  The command-line itself is essentially a program, a command interpreter, that on our behalf, executes other programs, often called `jobs`.  The executable program run by the command-line can be a utility or a server of some sort, or any number of applications.
 
-An operation system is comprised of two main parts: The first main part is the _kernel_, resposible for allocation of machine resources to the system programs.  System resources include like memory, disk space, and CPU cycles.  The second part are the _system programs_, which includes drivers, applications, shells, and any other file.
+An operation system is comprised of two main parts: The first main part is the _kernel_, responsible for allocation of machine resources to the system programs.  System resources include like memory, disk space, and CPU cycles.  The second part are the _system programs_, which includes drivers, applications, shells, and any other file.
 
 Falling into the second main part of an operating system, the command-line belongs to the _system programs_.
 
-##Nomencalture
+##Nomenclature
 
 People often use the terms _terminal_, _shell_, and sometimes even _prompt_ to mean, the command-line.  These terms are synonyms, so if you hear or read, _go to the terminal_, or, _open a shell_, that is to say, go to your terminal.
 
@@ -44,11 +47,17 @@ The command-line is a textual interface, meaning it only deals with text input a
 
 ##The Prompt
 
-On a Linux operating system, when you launch a terminal, you are often greated by an _issue_ message, identifying the version of Linux and perhpas the type of device you're using.  You'll then be presented with a prompt, often comprised of some information, a prompt symbol, then a cursor at which you can type text to enter and execute commands.
+On a Linux operating system, when you launch a terminal, you are often greeted by an _issue_ message, identifying the version of Linux and perhaps the type of device you're using.  You'll then be presented with a prompt, often comprised of some information, a prompt symbol, then a cursor at which you can type text to enter and execute commands.
 
-The prompt symbol will often be a `$` or `#` or sometimes a `>` charager.  The prompt character can be configured, so that's why you sometimes see a variation.
+The prompt symbol will often be a `$` or `#` or sometimes a `>` character.  The prompt character can be configured, so that's why you sometimes see a variation.
 
-On Cloud9, the bash terminal will print the name of the user with which you've logged in to the system, often followed by an `@` symbol, then a domain name, finally followed by the directory path in which you are currently situated.  The following image ends with even more information `(master)`, which is the git branch in which we're working:
+On Cloud9, the bash terminal will print:
+
+1. The name of the user with which you've logged in to the system
+2. Next, an `@` symbol, then a domain name.
+3. Finally, following the username and domain name is the directory path in which you are currently situated.  
+
+The following image ends with even more information `(master)`, which is the git branch in which we're working:
 
 <img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/bash-prompt.png" alt="Code a little">
 
@@ -110,11 +119,11 @@ Some flags can accept values, and as such, are like _named_ arguments, like we s
 
 Here' `-name` takes the value `foo`.
 
-Flags don't have to be in any particar order, and single letter flags can be compressed together, like `-rf`, which might mean, _recursive_ and _force_.
+Flags don't have to be in any particular order, and single letter flags can be compressed together, like `-rf`, which might mean, _recursive_ and _force_.
 
 ##Command Not Found
 
-If the command we're trying to execute is installed on the system, the command-line interpreter will find the application resposible for handling this command, execute it, passing to the application any arguments or flags we've provided.  If the command is not install, the terminal will report by saying:
+If the command we're trying to execute is installed on the system, the command-line interpreter will find the application responsible for handling this command, execute it, passing to the application any arguments or flags we've provided.  If the command is not install, the terminal will report by saying:
 
     myuser@myproject:~/workspace (master) $ opsparkrocks
     bash: opsparkrocks: command not found
@@ -143,13 +152,13 @@ On a Mac, using the `control` modifier key, we have access to several shortcuts 
 
 | Command | | Action |
 | :--- | --- | :--- |
-| `delete` | : | Erase one charater at a time |
+| `delete` | : | Erase one character at a time |
 | `control-w` | : | Erase one word at at time |
 | `control-u` | : | Erase the whole line from the cursor to the prompt |
-| `control-d` | : | Erase the next charater forward |
-| `control-h` | : | Erase the previous charater forward, same as `delete` |
+| `control-d` | : | Erase the next character forward |
+| `control-h` | : | Erase the previous character forward, same as `delete` |
 | `control-k` | : | Erase to the end of the line |
-| `control-y` | : | Paste the last deleted charater, word or line |
+| `control-y` | : | Paste the last deleted character, word or line |
 
 ##Cursor Movement
 
@@ -163,7 +172,7 @@ On a Mac, using the `control` modifier key, we have access to several shortcuts 
 
 We use the terms _process_, _job_, _service_, _command_ and _application_ interchangeably - they mean, the program that runs when we execute a command.
 
-You'll often need to kill a service or process that is running, maybe because you've launched it prematurely, launched the wrong command, it's time to shut down a server, or the process is taking too long.
+You'll often need to kill a service or process that is running, maybe because you've launched it prematurely, launched the wrong command, it's time to shutdown a server, or the process is taking too long.
 
 To kill a process on Linux, we can ask the operating system to send our process the TERM signal by typing `control-c`.  Here's a list of other handy kill type signals:
 
@@ -179,10 +188,10 @@ You can see the history of the commands you've executed by using the up and down
 
 | Command | | Action |
 | :--- | --- | :--- |
-| `up-arrow` | : | Shows the previous command excuted |
-| `down-arrow` | : | Shows the next command excuted, if any |
-| `control-p` | : | Shows the previous command excuted |
-| `control-n` | : | Shows the next command excuted, if any |
+| `up-arrow` | : | Shows the previous command executed |
+| `down-arrow` | : | Shows the next command executed, if any |
+| `control-p` | : | Shows the previous command executed |
+| `control-n` | : | Shows the next command executed, if any |
 
 ##The Power
 
@@ -196,10 +205,9 @@ Some reasons this is true are:
 
 2. Secondly, some commands available to you in a shell outstrip the features of the GUI equivalent.
 
-3. Finally, you can quickly write powerful shell scripts, programs that run in the shell interpreter, that can proform some dazzling computation.
+3. Finally, you can quickly write powerful shell scripts, programs that run in the shell interpreter, that can perform some dazzling computation.
 
-
-**
+---
 
 ## Opening a Terminal On Cloud9
 
@@ -212,7 +220,7 @@ If you cannot see the Console View, try selecting from the Cloud9 menu bar `View
 
 <img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/c9-open-console-view.png" alt="Code a little">
 
-If the Console _is_ open, but your command-line was closed (you can close tabs in the Console View by clicking the "`x`" on each tab, and sometimes this confuses newbies), select the "`+`" sign to the right of the last open tab on the Console, then select `New Terminal`.  Here's another screen shot:
+If the Console _is_ open, but your command-line was closed (you can close tabs in the Console View by clicking the "`x`" on each tab, and sometimes this confuses newbies), select the "`+`" sign to the right of the last open tab on the Console, then select `New Terminal`.  Here's another screenshot:
 
 <img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/c9-open-new-terminal.png" alt="Code a little">
 
@@ -226,7 +234,9 @@ We highly suggest installing <a href="http://www.iterm2.com/" target="_blank">iT
 
 On Windows, press the Windows button, then type `cmd` into the prompt dialogue, then hit return, this will launch the terminal on Windows.  The commands on Windows are often different from Unix-like systems, so keep that in mind.  If commands we discuss are not found on Windows, you can Google for solutions to installing <a href="http://gnuwin32.sourceforge.net/" target="_blank">GNU</a> equivalent for Windows.  Even if you're working on a Windows machine, the exercise below is meant to be completed in Cloud9, which uses an Ubuntu operating system, which is a Linux distribution, and by default uses a `bash` terminal.
 
-##Be a Superuser
+---
+
+##Become a Superuser
 
 Learning to use the command-line effectively can seem daunting when you're new at it.  All these phrases you type into this black window, some take input, how does anyone get good at this?  I find the best way to learn is to have a reason to learn, and you'll certainly have that reason as you progress in learning to write apps.
 
@@ -236,7 +246,9 @@ Here's some places to start:
 
 <a href="https://docs.google.com/forms/d/1_yuHa0c_OrihZDXik5iTbchmQYd7ylAycq2M5yuLZdE/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
 
-##More Leearning Resources
+---
+
+##More Learning Resources
 
 One of the most powerful features of the Internet is that others have shared their knowledge, so instead of re-inventing the wheel on this one, I'd like to shout out to Zed A. Shaw, who took the time to write and share an excellent primer on, among other topics, learning the command-line, and so I highly recommend going through these lessons:
 
