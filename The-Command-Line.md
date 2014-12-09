@@ -336,7 +336,7 @@ Google is the best resource here: just Google:
 
     Linux find
 
-...and you'll come across a good deal of tutorials on the bash command with which you need assistance.
+...and you'll come across a good deal of tutorials on the bash command with which you need assistance.  Here above, we're searching on the keyword _Linux_, because we want to learn something about a command on the Lixux operating system, plus the keyword _find_, because we want info on the find command.
 
 There's also built in support for many commands:  Many offer help if you pass the `-h` or `-help` flag.  Try either, the command might not be configured for one, but the other.  For example, try:
 
