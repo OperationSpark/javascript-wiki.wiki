@@ -14,7 +14,7 @@
  - [The Prompt](#user-content-the-prompt)
  - [Bash](#user-content-bash)
 - [The Executioner](#user-content-the-executioner)
- - [Executing a Command](#user-content-executing-commands-:where-the-fun-begins)
+ - [Executing a Command](#user-content-executing-commands)
  - [Arguments](#user-content-arguments)
  - [Flags](#user-content-flags)
  - [Command Not Found](#user-content-command-not-found)
@@ -83,7 +83,7 @@ This will expand and return the name or path to the executable.
 
 ##The Executioner
 
-###Executing Commands : Where the Fun Begins
+###Executing Commands
 
 We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.  The `ls` command stands for _list services_, and will print a list of all files and subdirectories within the current directory.  The `pwd` command stands for _present working directory`, which prints the path to your current directory.
 
