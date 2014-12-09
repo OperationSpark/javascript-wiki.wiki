@@ -234,7 +234,9 @@ Here's some places to start:
 
 ---
 
-## Opening a Terminal On Cloud9
+##Finding The Terminal
+
+### Opening a Terminal On Cloud9
 
 On Cloud9, the terminal is usually open by default, and located in a tab of the Console View, usually positioned at the bottom of the screen slightly to the right-side.  The command-line tab will say "bash", followed by your username.  Your Cloud9 color configuration may be different from these screenshots, but here's an image showing the bash terminal on Cloud9:
 
@@ -249,7 +251,7 @@ If the Console _is_ open, but your command-line was closed (you can close tabs i
 
 <img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/c9-open-new-terminal.png" alt="Code a little">
 
-##Opening a Terminal on Mac OS X
+###Opening a Terminal on Mac OS X
 
 On Mac OS X, open spotlight with the keystrokes, Command-Space, then start typing "Terminal".  The Terminal program will show up in the dialogue box and you can simply select it and hit return - this will launch the terminal.
 
