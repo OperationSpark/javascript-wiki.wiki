@@ -10,6 +10,8 @@
 
 ###Killing, Pausing & Resuming
 
+| Command | | Action |
+| :--- | --- | :--- |
 | `control-c` | : | Kills any running process |
 | `control-z` | : | Suspends any program |
 | `fg` | : | Foreground, will resume a suspending program |
