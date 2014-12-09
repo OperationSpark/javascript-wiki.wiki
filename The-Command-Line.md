@@ -55,7 +55,7 @@ People often use the terms _terminal_, _shell_, and sometimes _prompt_ or _comma
 
 ###Textual Interface
 
-The command-line is a textual interface, meaning it only deals with text input and displays text output.  It's as simple as that: no graphics.  In fact, on all GUI operating systems, like Mac OS X or Window, the terminal is actually a terminal emulator, that is, a GUI application designed to look and act like the terminals that ran on older systems without graphics processors.
+The command-line is a textual interface, meaning it only deals with text input and displays text output.  It's as simple as that: no graphics.  In fact, on all GUI operating systems, like Mac OS X or Windows, the terminal is actually a terminal emulator, that is, a GUI application designed to look and act like the terminals that ran on older systems without graphics processors.
 
 ###The Prompt
 
@@ -69,9 +69,13 @@ On Cloud9, the bash terminal will print:
 2. Next, an `@` symbol, then a domain name.
 3. Finally, following the username and domain name is the directory path in which you are currently situated.  
 
-The following image ends with even more information `(master)`, which is the git branch in which we're working:
+The following image ends with even more information `(master)`, which is the git branch in which we're working.  Notice also in this image from the Cloud9 workspace, the cursor is currently _black_, and this signifies the terminal has the focus.
 
 <img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/bash-prompt.png" alt="Code a little">
+
+> **TIP:** In Cloud9, you must always _click_ the terminal window-pane to give it the _focus_.  If the terminal does _not_ have the focus, the terminal cursor will be a non-filled outlined retangle, and not filled-in with the color black.
+
+>When we say _focus_, we're talking about applications who's elements can receive the focus of input or control: sometimes you can _tab_ through focus, like on a web-form, and often times you can also _click-in_ to the element to give it the focus.  It can be a bit confusing in Cloud9 to remember to give the terminal focus, because when you're editing code, the text-editor has the focus, and often you'll need to switch between the two panes in the IDE.
 
 ##Bash
 
