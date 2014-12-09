@@ -6,11 +6,12 @@
 
 **Table of Contents**
 
-- [The Original Handshake](#user-content-the-original-handshake)
-- [A Program That Runs Programs](#user-content-a-program-that-runs-programs)
-- [Nomenclature](#user-content-nomenclature)
-- [Textual Interface](#user-content-textual-interface)
-- [The Prompt](#user-content-the-prompt)
+- [What Is This Thing And How Do I Stop It?](#user-content-what-is-this-thing-and-how-do-i-stop-it)
+ - [The Original Handshake](#user-content-the-original-handshake)
+ - [A Program That Runs Programs](#user-content-a-program-that-runs-programs)
+ - [Nomenclature](#user-content-nomenclature)
+ - [Textual Interface](#user-content-textual-interface)
+ - [The Prompt](#user-content-the-prompt)
 - [Executing a Command](#user-content-executing-commands-where-the-fun-begins)
 - [Arguments](#user-content-arguments)
 - [Flags](#user-content-flags)
@@ -28,12 +29,13 @@
 - [More Learning Resources](#user-content-more-learning-resources)
 
 ---
+##What Is This Thing And How Do I Stop It?
 
-##The Original Handshake
+###The Original Handshake
 
 <a href="http://en.wikipedia.org/wiki/Command-line_interface" target="_blank">The command-line interface</a> is a powerful tool for interacting with computers, and until the advent of <a href="http://en.wikipedia.org/wiki/Graphical_user_interface" target="_blank">GUI (Graphical User Interface)</a> based operating systems, like Windows or Mac OS, the command-line was the primary tool for controlling computers.
 
-##A Program That Runs Programs
+###A Program That Runs Programs
 
 What is the command-line?  The command-line itself is essentially a program, a command interpreter, that on our behalf, executes other programs, often called `jobs`.  The executable program run by the command-line can be a utility or a server of some sort, or any number of applications.
 
@@ -41,15 +43,15 @@ An operation system is comprised of two main parts: The first main part is the _
 
 Falling into the second main part of an operating system, the command-line belongs to the _system programs_.
 
-##Nomenclature
+###Nomenclature
 
 People often use the terms _terminal_, _shell_, and sometimes even _prompt_ to mean, the command-line.  These terms are synonyms, so if you hear or read, _go to the terminal_, or, _open a shell_, that is to say, go to your terminal.
 
-##Textual Interface
+###Textual Interface
 
 The command-line is a textual interface, meaning it only deals with text input and displays text output.  It's as simple as that: no graphics.  In fact, on all GUI operating systems, like Mac OS X or Window, the terminal is actually a terminal emulator, that is, a GUI application designed to look and act like the terminals that ran on older systems without graphics processors.
 
-##The Prompt
+###The Prompt
 
 On a Linux operating system, when you launch a terminal, you are often greeted by an _issue_ message, identifying the version of Linux and perhaps the type of device you're using.  You'll then be presented with a prompt, often comprised of some information, a prompt symbol, then a cursor at which you can type text to enter and execute commands.
 
@@ -168,6 +170,8 @@ On a Mac, using the `control` modifier key, we have access to several shortcuts 
 
 | Command | | Action |
 | :--- | --- | :--- |
+| `left-arrow` | : | Goes left, one character at a time |
+| `right-arrow` | : | Goes right, one character at a time |
 | `control-a` | : | Goes to the beginning of the line |
 | `control-e` | : | Goes to the end of the line |
 | `control-xx` | : | Toggle between start of line and current cursor position |
