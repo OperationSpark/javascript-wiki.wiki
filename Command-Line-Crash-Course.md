@@ -27,7 +27,7 @@
 - [Become a Superuser](#user-content-become-a-superuser)
 - [Finding the Terminal](#user-content-finding-the-terminal)
  - [Opening a Terminal on Cloud9](#user-content-opening-a-terminal-on-cloud9)
- - [Opening a Terminal on Mac OS X](#user-content-opening-a-terminal-on-mac)
+ - [Opening a Terminal on Mac OS X](#user-content-opening-a-terminal-on-mac-os-x)
  - [Opening a Terminal on Windows](#user-content-opening-a-terminal-on-windows)
 - [More Learning Resources](#user-content-more-learning-resources)
 
