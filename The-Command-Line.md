@@ -4,6 +4,7 @@
 - [What Is This Thing And How Do I Stop It?](#user-content-what-is-this-thing-and-how-do-i-stop-it)
  - [The Original Handshake](#user-content-the-original-handshake)
  - [A Program That Runs Programs](#user-content-a-program-that-runs-programs)
+ - [The Programs the Program Runs](#user-content-the-programs-the program-runs)
  - [Nomenclature](#user-content-nomenclature)
  - [Textual Interface](#user-content-textual-interface)
  - [The Prompt](#user-content-the-prompt)
@@ -50,6 +51,14 @@ What is the command-line?  The command-line itself is essentially a program, a c
 An operation system is comprised of two main parts: The first main part is the _kernel_, responsible for allocation of machine resources to the system programs.  System resources include like memory, disk space, and CPU cycles.  The second part are the _system programs_, which includes drivers, applications, shells, and any other file.
 
 Falling into the second main part of an operating system, the command-line belongs to the _system programs_.
+
+###The Programs the Program Runs
+
+Bash executes commands that are software applications of some sort.  They are sometimes called jobs, programs, applications, services, or executables.  Bash commands are written in the bash programming language, often called bash scripts.
+
+The operating system we'll be using through Cloud9 is called Linux, written by a bad-ass named Linus Torvalds.  Many of the commands that come packaged with a Linux distribution are in fact GNU software, and not written by Mr Torvalds.  <a href="http://en.wikipedia.org/wiki/GNU" target="_blank">GNU is a cool project initiated by Richard Stallman in 1983</a>.
+
+There are many handy built-in commands that will help you in productivity, and in fact, you can even write your own!
 
 ###Nomenclature
 
@@ -112,13 +121,15 @@ This will expand and return the name of the shell you're using or path to the ex
 
 ###Executing Commands
 
-We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.  If we're adding arguments and or flags, we must put a space between each discrete eletment of the command, that is, a space after the command name, a space between arguments, and a space between flags and their inputs, if any.
+We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.
+
+If we're adding arguments and or flags, we must put a space between each discrete eletment of the command, that is, a space after the command name, a space between arguments, and a space between flags and their inputs, if any.
 
 The `ls` command stands for _list services_, and will print a list of all files and sub-directories within the current directory.  The `pwd` command stands for _present working directory_, which prints the path to your current directory.  Both `ls` and `pwd` are examples of commands that can be executed without arguments.
 
     $ find / -name foo
 
-In example above, the command is `find` (a command to search the filesystem for files), and we're passing in the first argument of `/` (which here means _start the search from the root directory_), then we're passing the `-name` flag with a value of `foo` (which specifies the name on which to perform the search for files).
+In example above, the command is `find` (a command to search the filesystem for files), and we're passing in the first argument of `/` (which here means _start the search from the root directory_), then we're passing the `-name` flag with a value of `foo` (which specifies the name on which to perform the search for files, and so in this case, we're asking to search for files named `foo`).
 
 ###Arguments
 
@@ -212,7 +223,7 @@ On a Mac, using the `control` modifier key, we have access to several shortcuts 
 | `control-k` | : | Erase to the end of the line |
 | `control-y` | : | Paste the last deleted character, word or line |
 
-##Killing a Process
+###Killing a Process
 
 We use the terms _process_, _job_, _service_, _command_ and _application_ interchangeably - they mean, the program that runs when we execute a command.
 
@@ -228,7 +239,8 @@ To kill a process on Linux, we can ask the operating system to send our process 
 
 ###Navigating the Filesystem
 
-As mentined above, when starting a terminal, by default you'll be in the user's home directory.  But you'll never stay on one place; you'll need to shuttle around the filesystem to get your work done.  To navigate on the filesystem, you'll be using the `cd` command, which stands for _change directory_. 
+As mentined above, when starting a terminal, by default you'll be in the user's home directory.  But you'll never stay on one place; you'll need to shuttle around the filesystem to get your work done.  To navigate on the filesystem, you'll be using the `cd` command, which stands for _change directory_.
+
 `cd` is a command that requires an argument, which must be the path to directory to which you want to change.
 
    cd ~/workspace
@@ -252,7 +264,7 @@ jfraboni@shoutout:~/workspace (master) $
 
 In this case on Cloud9, the ubuntu directory represents the home directory, as each Cloud9 workspace is spooled-up with it's own home directory, and a user can have multiple workspaces.
 
-##Command History
+###Command History
 
 You can see the history of the commands you've executed by using the up and down arrow keys.  Doing so will cycle backwards and forwards through the history of your work, and this is handy for re-executing commands you'll use often, or, if you make a mistake and want to correct and run the command again.
 
@@ -317,6 +329,19 @@ We highly suggest installing <a href="http://www.iterm2.com/" target="_blank">iT
 On Windows, press the Windows button, then type `cmd` into the prompt dialogue, then hit return, this will launch the terminal on Windows.  The commands on Windows are often different from Unix-like systems, so keep that in mind.  If commands we discuss are not found on Windows, you can Google for solutions to installing <a href="http://gnuwin32.sourceforge.net/" target="_blank">GNU</a> equivalent for Windows.  Even if you're working on a Windows machine, the exercise below is meant to be completed in Cloud9, which uses an Ubuntu operating system, which is a Linux distribution, and by default uses a `bash` terminal.
 
 ---
+##Finding Help
+
+Google is the best resource here: just Google:
+
+    Linux find
+
+And you'll come across a good deal of tutorials on the bash command with which you need assistance.
+
+There's also built in support for many commands:  Many offer help if you pass the `-h` or `-help` flag.  Try either, the command might not be configured for one, but the other.  For example, try:
+
+   find -help
+
+Many built-in GNU commands have `man` pages, short for _manual_, but it seems like everyone one that wrote a man page is dead, and no one living can ascertain what they meant in the manual page - all that to say, I don't really recommend them for newcomers; Googling will yield better help.
 
 ##More Learning Resources
 
