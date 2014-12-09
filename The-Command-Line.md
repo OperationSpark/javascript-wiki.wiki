@@ -27,6 +27,7 @@
  - [Opening a Terminal on Cloud9](#user-content-opening-a-terminal-on-cloud9)
  - [Opening a Terminal on Mac OS X](#user-content-opening-a-terminal-on-mac-os-x)
  - [Opening a Terminal on Windows](#user-content-opening-a-terminal-on-windows)
+- [Finding Help](#user-content-finding-help)
 - [More Learning Resources](#user-content-more-learning-resources)
 
 ***
@@ -335,7 +336,7 @@ Google is the best resource here: just Google:
 
     Linux find
 
-And you'll come across a good deal of tutorials on the bash command with which you need assistance.
+...and you'll come across a good deal of tutorials on the bash command with which you need assistance.
 
 There's also built in support for many commands:  Many offer help if you pass the `-h` or `-help` flag.  Try either, the command might not be configured for one, but the other.  For example, try:
 
