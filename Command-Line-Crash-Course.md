@@ -27,8 +27,8 @@
 - [Become a Superuser](#user-content-become-a-superuser)
 - [Finding the Terminal](#user-content-finding-the-terminal)
  - [Opening a Terminal on Cloud9](#user-content-opening-a-terminal-on-cloud9)
- - [Opening a Terminal on Mac OS X](#user-content-using-a-terminal-on-mac)
- - [Opening a Terminal on Windows](#user-content-using-a-terminal-on-windows)
+ - [Opening a Terminal on Mac OS X](#user-content-opening-a-terminal-on-mac)
+ - [Opening a Terminal on Windows](#user-content-opening-a-terminal-on-windows)
 - [More Learning Resources](#user-content-more-learning-resources)
 
 ---
@@ -236,7 +236,7 @@ Here's some places to start:
 
 ##Finding The Terminal
 
-### Opening a Terminal On Cloud9
+###Opening a Terminal On Cloud9
 
 On Cloud9, the terminal is usually open by default, and located in a tab of the Console View, usually positioned at the bottom of the screen slightly to the right-side.  The command-line tab will say "bash", followed by your username.  Your Cloud9 color configuration may be different from these screenshots, but here's an image showing the bash terminal on Cloud9:
 
@@ -257,7 +257,7 @@ On Mac OS X, open spotlight with the keystrokes, Command-Space, then start typin
 
 We highly suggest installing <a href="http://www.iterm2.com/" target="_blank">iTerm2</a> - it's a great terminal program with more advanced features than the stock terminal that comes with OS X.
 
-##Opening a Terminal on Windows
+###Opening a Terminal on Windows
 
 On Windows, press the Windows button, then type `cmd` into the prompt dialogue, then hit return, this will launch the terminal on Windows.  The commands on Windows are often different from Unix-like systems, so keep that in mind.  If commands we discuss are not found on Windows, you can Google for solutions to installing <a href="http://gnuwin32.sourceforge.net/" target="_blank">GNU</a> equivalent for Windows.  Even if you're working on a Windows machine, the exercise below is meant to be completed in Cloud9, which uses an Ubuntu operating system, which is a Linux distribution, and by default uses a `bash` terminal.
 
