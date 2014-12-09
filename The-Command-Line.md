@@ -339,7 +339,7 @@ And you'll come across a good deal of tutorials on the bash command with which y
 
 There's also built in support for many commands:  Many offer help if you pass the `-h` or `-help` flag.  Try either, the command might not be configured for one, but the other.  For example, try:
 
-   find -help
+    jfraboni@shoutout:~/workspace (master) $ find -help
 
 Many built-in GNU commands have `man` pages, short for _manual_, but it seems like everyone one that wrote a man page is dead, and no one living can ascertain what they meant in the manual page - all that to say, I don't really recommend them for newcomers; Googling will yield better help.
 
