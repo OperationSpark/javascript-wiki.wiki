@@ -12,20 +12,23 @@
  - [Nomenclature](#user-content-nomenclature)
  - [Textual Interface](#user-content-textual-interface)
  - [The Prompt](#user-content-the-prompt)
-- [Executing a Command](#user-content-executing-commands-where-the-fun-begins)
-- [Arguments](#user-content-arguments)
-- [Flags](#user-content-flags)
-- [Command Not Found](#user-content-command-not-found)
-- [Bash](#user-content-bash)
-- [Fixing Mistakes](#user-content-fixing-mistakes)
-- [Cursor Movement](#user-content-cursor-movement)
-- [Killing a Process](#user-content-killing-a-process)
-- [Command History](#user-content-command-history)
-- [The Power](#user-content-the-power)
-- [Opening a Terminal on Cloud9](#user-content-opening-a-terminal-on-cloud9)
-- [Opening a Terminal on Mac OS X](#user-content-using-a-terminal-on-mac)
-- [Opening a Terminal on Windows](#user-content-using-a-terminal-on-windows)
+ - [Bash](#user-content-bash)
+- [The Executioner](#user-content-the-executioner)
+ - [Executing a Command](#user-content-executing-commands-where-the-fun-begins)
+ - [Arguments](#user-content-arguments)
+ - [Flags](#user-content-flags)
+ - [Command Not Found](#user-content-command-not-found)
+- [Practical Stuff](#user-content-practical-stuff)
+ - [Fixing Mistakes](#user-content-fixing-mistakes)
+ - [Cursor Movement](#user-content-cursor-movement)
+ - [Killing a Process](#user-content-killing-a-process)
+ - [Command History](#user-content-command-history)
+- [Superpowers](#user-content-superpowers)
 - [Become a Superuser](#user-content-become-a-superuser)
+- [Finding the Terminal](#user-content-finding-the-terminal)
+ - [Opening a Terminal on Cloud9](#user-content-opening-a-terminal-on-cloud9)
+ - [Opening a Terminal on Mac OS X](#user-content-using-a-terminal-on-mac)
+ - [Opening a Terminal on Windows](#user-content-using-a-terminal-on-windows)
 - [More Learning Resources](#user-content-more-learning-resources)
 
 ---
@@ -67,7 +70,20 @@ The following image ends with even more information `(master)`, which is the git
 
 <img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/bash-prompt.png" alt="Code a little">
 
-##Executing Commands : Where the Fun Begins
+##Bash
+
+There are many types of command interpreters, and the one we'll be dealing with is _bash_ running on a Unix-like system.  Bash stands for _Bourne Again Shell_, a play on the fact that it is a superlative version of an older command interpreter named for and written by a guy named Bourne.
+
+**TIP:** If you want to know which command interpreter you're running, type the following command at the prompt:
+    
+    myuser@myproject:~/workspace (master) $ echo $0
+    bash
+    
+This will expand and return the name or path to the executable.
+
+##The Executioner
+
+###Executing Commands : Where the Fun Begins
 
 We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.  The `ls` command stands for _list services_, and will print a list of all files and subdirectories within the current directory.  The `pwd` command stands for _present working directory`, which prints the path to your current directory.
 
@@ -75,7 +91,7 @@ We execute commands on the computer by inputting the name of the command, like `
 
 In example above, the command is `find`, and we're passing in the first argument of `/`, which here means _start the search from the root directory_, then we're passing the `-name` flag with a value of `foo`, which specifies the name on which to perform the search.
 
-##Arguments
+###Arguments
 
 Command-line arguments are values or information we pass to a command.  The command can be written to either expect arguments or optionally handle them.
 
@@ -91,7 +107,7 @@ Running the command like so:
     
 ...lists all of the services in the directory at `path/to/some/directory`.
 
-##Flags
+###Flags
 
 Commands can optionally handle flags.  Denoted by the `-` prefix on a letter or word, flags can behave like switches: if passed, the switch is on, if not off, etc.  Again, the `ls` command can be executed with the `-a` flag, which means, include any _hidden_ files:
 
@@ -127,7 +143,7 @@ Here' `-name` takes the value `foo`.
 
 Flags don't have to be in any particular order, and single letter flags can be compressed together, like `-rf`, which might mean, _recursive_ and _force_.
 
-##Command Not Found
+###Command Not Found
 
 If the command we're trying to execute is installed on the system, the command-line interpreter will find the application responsible for handling this command, execute it, passing to the application any arguments or flags we've provided.  If the command is not install, the terminal will report by saying:
 
@@ -137,18 +153,9 @@ If the command we're trying to execute is installed on the system, the command-l
 
 **TIP:** Remember, to execute a command, you first type the command, then you MUST press the Return/Enter key - this gives you the chance to check your typing!
 
-##Bash
+##Practical Stuff
 
-There are many types of command interpreters, and the one we'll be dealing with is _bash_ running on a Unix-like system.  Bash stands for _Bourne Again Shell_, a play on the fact that it is a superlative version of an older command interpreter named for and written by a guy named Bourne.
-
-**TIP:** If you want to know which command interpreter you're running, type the following command at the prompt:
-    
-    myuser@myproject:~/workspace (master) $ echo $0
-    bash
-    
-This will expand and return the name or path to the executable.
-
-##Fixing Mistakes
+###Fixing Mistakes
 
 Nobody is a great typer, that's why it's not an Olympic sport - you'll make mistakes at the command-line often.
 
@@ -201,7 +208,7 @@ You can see the history of the commands you've executed by using the up and down
 | `control-p` | : | Shows the previous command executed |
 | `control-n` | : | Shows the next command executed, if any |
 
-##The Power
+##Superpowers
 
 The terminal still offers the most powerful way to interact with Unix-like Systems.  As you become proficient as a developer, you will find yourself using the command-line more and more to assist in your work, so it's best to get use to it at the outset.  In no time, you'll be controlling your computer like a pro.
 
@@ -214,6 +221,16 @@ Some reasons this is true are:
 2. Secondly, some commands available to you in a shell outstrip the features of the GUI equivalent.
 
 3. Finally, you can quickly write powerful shell scripts, programs that run in the shell interpreter, that can perform some dazzling computation.
+
+##Become a Superuser
+
+Learning to use the command-line effectively can seem daunting when you're new at it.  All these phrases you type into this black window, some take input, how does anyone get good at this?  I find the best way to learn is to have a reason to learn, and you'll certainly have that reason as you progress in learning to write apps.
+
+Here's some places to start:
+
+<a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+
+<a href="https://docs.google.com/forms/d/1_yuHa0c_OrihZDXik5iTbchmQYd7ylAycq2M5yuLZdE/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
 
 ---
 
@@ -241,18 +258,6 @@ We highly suggest installing <a href="http://www.iterm2.com/" target="_blank">iT
 ##Opening a Terminal on Windows
 
 On Windows, press the Windows button, then type `cmd` into the prompt dialogue, then hit return, this will launch the terminal on Windows.  The commands on Windows are often different from Unix-like systems, so keep that in mind.  If commands we discuss are not found on Windows, you can Google for solutions to installing <a href="http://gnuwin32.sourceforge.net/" target="_blank">GNU</a> equivalent for Windows.  Even if you're working on a Windows machine, the exercise below is meant to be completed in Cloud9, which uses an Ubuntu operating system, which is a Linux distribution, and by default uses a `bash` terminal.
-
----
-
-##Become a Superuser
-
-Learning to use the command-line effectively can seem daunting when you're new at it.  All these phrases you type into this black window, some take input, how does anyone get good at this?  I find the best way to learn is to have a reason to learn, and you'll certainly have that reason as you progress in learning to write apps.
-
-Here's some places to start:
-
-<a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
-
-<a href="https://docs.google.com/forms/d/1_yuHa0c_OrihZDXik5iTbchmQYd7ylAycq2M5yuLZdE/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
 
 ---
 
