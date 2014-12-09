@@ -94,7 +94,7 @@ This will expand and return the name of the shell you're using or path to the ex
 
 We execute commands on the computer by inputting the name of the command, like `ls` or `pwd`, sometimes accompanied by one or more arguments, then pressing the `Return/Enter` key.
 
-The `ls` command stands for _list services_, and will print a list of all files and sub-directories within the current directory.  The `pwd` command stands for _present working directory`, which prints the path to your current directory.  Both `ls` and `pwd` are examples of commands that can be executed without arguments.
+The `ls` command stands for _list services_, and will print a list of all files and sub-directories within the current directory.  The `pwd` command stands for _present working directory_, which prints the path to your current directory.  Both `ls` and `pwd` are examples of commands that can be executed without arguments.
 
     $ find / -name foo
 
