@@ -1,6 +1,6 @@
 **Table of Contents**
 
-- [Code & Quiz](#user-content-code-&-quiz)
+- [Code & Quiz](#user-content-code-and-quiz)
 - [What Is This Thing And How Do I Stop It?](#user-content-what-is-this-thing-and-how-do-i-stop-it)
  - [The Original Handshake](#user-content-the-original-handshake)
  - [A Program That Runs Programs](#user-content-a-program-that-runs-programs)
@@ -28,7 +28,7 @@
 
 ***
 
-##Code & Quiz
+##Code and Quiz
 
 <a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
 
