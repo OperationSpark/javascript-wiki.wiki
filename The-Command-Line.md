@@ -228,10 +228,7 @@ To kill a process on Linux, we can ask the operating system to send our process 
 
 ###Navigating the Filesystem
 
-As mentined above, when starting a terminal, by default you'll be in the user's home directory.
-
-To navigate on the filesystem, you'll be using the `cd` command, which stands for _change directory_
-
+As mentined above, when starting a terminal, by default you'll be in the user's home directory.  But you'll never stay on one place; you'll need to shuttle around the filesystem to get your work done.  To navigate on the filesystem, you'll be using the `cd` command, which stands for _change directory_. 
 `cd` is a command that requires an argument, which must be the path to directory to which you want to change.
 
    cd ~/workspace
