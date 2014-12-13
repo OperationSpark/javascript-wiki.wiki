@@ -34,7 +34,7 @@
 
 ##Code and Quiz
 
-<a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+<a href="https://github.com/OperationSpark/the-command-line/blob/master/README.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
 
 <a href="https://docs.google.com/forms/d/1_yuHa0c_OrihZDXik5iTbchmQYd7ylAycq2M5yuLZdE/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
 
@@ -296,7 +296,7 @@ Learning to use the command-line effectively can seem daunting when you're new a
 
 Here's some places to start:
 
-<a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+<a href="https://github.com/OperationSpark/the-command-line/blob/master/README.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
 
 <a href="https://docs.google.com/forms/d/1_yuHa0c_OrihZDXik5iTbchmQYd7ylAycq2M5yuLZdE/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
 
