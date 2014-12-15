@@ -55,7 +55,7 @@ Falling into the second main part of an operating system, the command-line belon
 
 ###The Programs the Program Runs
 
-Bash executes commands that are software applications of some sort.  They are sometimes called jobs, programs, applications, services, or executables.  Bash commands are written in the bash programming language, often called bash scripts.
+Bash executes commands that are software applications of some sort.  They are sometimes called jobs, programs, applications, services, or executables.  Bash commands are applications written in the bash programming language, often called bash scripts.  Many programs, despite their authoring language or executable, can be run from within a Bash terminal.  For example, you can run a Node.js script or Python REPL from Bash.
 
 The operating system we'll be using through Cloud9 is called Linux, written by a bad-ass named Linus Torvalds.  Many of the commands that come packaged with a Linux distribution are in fact GNU software, and not written by Mr Torvalds.  <a href="http://en.wikipedia.org/wiki/GNU" target="_blank">GNU is a cool project initiated by Richard Stallman in 1983</a>.
 
