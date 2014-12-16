@@ -2,7 +2,7 @@
 
 - [Cursor Movement](#user-content-cursor-movement)
 - [Fixing Mistakes](#user-content-fixing-mistakes)
-- [Killing a Process](#user-content-killing-a-process)
+- [Killing, Pausing & Resuming](#user-content-killing-pausing-&-resuming)
 - [Navigating the Filesystem](#user-content-navigating-the-filesystem)
 - [Command History](#user-content-command-history)
 
