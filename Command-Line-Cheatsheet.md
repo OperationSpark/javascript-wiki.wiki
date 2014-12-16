@@ -2,7 +2,7 @@
 
 - [Cursor Movement](#user-content-cursor-movement)
 - [Fixing Mistakes](#user-content-fixing-mistakes)
-- [Killing, Pausing & Resuming](#user-content-killing-pausing-&-resuming)
+- [Killing, Pausing & Resuming](#user-content-killing-pausing-and-resuming)
 - [Navigating the Filesystem](#user-content-navigating-the-filesystem)
 - [Command History](#user-content-command-history)
 
@@ -28,7 +28,7 @@
 | `control-k` | : | Erase to the end of the line |
 | `control-y` | : | Paste the last deleted character, word or line |
 
-###Killing, Pausing & Resuming
+###Killing Pausing and Resuming
 
 | Command | | Action |
 | :--- | --- | :--- |
