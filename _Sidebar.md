@@ -24,8 +24,6 @@
 
 [Loops](/OperationSpark/javascript-wiki/wiki/Loops)
 
-[Networking Basics](/OperationSpark/javascript-wiki/wiki/Networking-Basics)
-
 [Objects](/OperationSpark/javascript-wiki/wiki/Objects)
 
 [RegEx](/OperationSpark/javascript-wiki/wiki/RegEx)
@@ -38,13 +36,15 @@
 
 [WritingApps](/OperationSpark/javascript-wiki/wiki/WritingApps)
 
-### Other
+### The Good Stuff
 
 [The Command Line](/OperationSpark/javascript-wiki/wiki/The-Command-Line)
 
 [Command Line Cheatsheet](/OperationSpark/javascript-wiki/wiki/Command-Line-Cheatsheet)
 
 [The File System](/OperationSpark/javascript-wiki/wiki/The-File-System)
+
+[Networking Basics](/OperationSpark/javascript-wiki/wiki/Networking-Basics)
 
 ### Front end
 
