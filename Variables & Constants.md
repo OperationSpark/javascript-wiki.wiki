@@ -32,14 +32,30 @@ When the JavaScript interpreter executes or runs a program, we can ask it at run
 > A JavaScript identifier must start with a letter, underscore (_), or dollar sign ($); subsequent characters can also be digits (0-9). Because JavaScript is case sensitive, letters include the characters "A" through "Z" (uppercase) and the characters "a" through "z" (lowercase).
 Variables are so called because we can change the values to which they point.  By contrast, the value of a constant can never change once assigned.
 
+By convention, we name variables using camelcase, where there is not spaces between words in the name, and the first letter of the variable name is lowercase, and each subsequent word in the name starts with an uppercase letter:
+
+````javascript
+var thisIsCamelCase = 'camel case';
+````
+
 ####Variables verses Constants
 
 Contextually, you will come to understand when to use either a variable or constant.  For example, while a person's birth date is constant, their age is not:
 
 ```javascript
-const birthDate = new Date(1987, 03, 07);
+const BIRTH_DATE = new Date(1987, 03, 07);
 var age = 27;
 ```
+
+By convention, we name constants using all uppercase, separating words by _ underscores.
+
+You might, for example, want to use constants to list immutable objects, that is, things that will never change, like the states in your application:
+
+````javascript
+const GAME_OVER = 0;
+const GAME_LOBBY = 1;
+const GAME_PLAY = 2;
+````
 
 ###Variables
 
@@ -75,18 +91,18 @@ By initializing `total` to `0`, _if_ there's no items in the shoppingCart, the v
 When we create constants, we use the keyword _const_ and assign a value to it immediately:
 
 ```javascript
-const birthPlace = "Timbuktu";
-console.log(birthPlace); // prints Timbuktu
+const BIRTH_PLACE = "Timbuktu";
+console.log(BIRTH_PLACE); // prints Timbuktu
 ```
 
 In the Node REPL, after initializing the constant birthPlace, if you tried to change the value, nothing would happen because once set, the value of a constant cannot change:
 
 ```javascript
-const birthPlace = "Timbuktu";
-console.log(birthPlace); // prints Timbuktu
+const BIRTH_PLACE = "Timbuktu";
+console.log(BIRTH_PLACE); // prints Timbuktu
 
-birthPlace = "North Bay";
-console.log(birthPlace); // prints Timbuktu
+BIRTH_PLACE = "North Bay";
+console.log(BIRTH_PLACE); // prints Timbuktu
 ```
 
 Constants are forever, while in scope!
