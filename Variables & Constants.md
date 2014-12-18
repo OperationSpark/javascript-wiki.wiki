@@ -27,6 +27,13 @@ Technically speaking, variables and constants are names or identifiers or aliase
 
 When the JavaScript interpreter executes or runs a program, we can ask it at runtime to store a value by a name we provide, and by this, we can look up this value by its name to use at a later time.
 
+#### var and const Keywords
+
+We create variables and constants using the `var` or `const` keyword, followed by the name, or _alias_ we want to use to reference the variable or constant, and optionally we can also initialize the variable or constant to a value:
+
+````javascript
+var nameFirst = "John";
+````
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Values,_variables,_and_literals" target="_blank">From the Mozilla developer docs:</a>
 
 > A JavaScript identifier must start with a letter, underscore (_), or dollar sign ($); subsequent characters can also be digits (0-9). Because JavaScript is case sensitive, letters include the characters "A" through "Z" (uppercase) and the characters "a" through "z" (lowercase).
