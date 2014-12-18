@@ -20,7 +20,7 @@ var
 /*
  * declare a constant, the value of which cannot be changed
  */
-const birthPlace = "Timbuktu";
+const BIRTH_PLACE = "Timbuktu";
 ```
 
 Technically speaking, variables and constants are names or identifiers or aliases to locations in memory where we've stored values.
