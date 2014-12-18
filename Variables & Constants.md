@@ -23,11 +23,16 @@ var
 const birthPlace = "Timbuktu";
 ```
 
-Technically speaking, variables and constants are pointers to locations in memory where we've stored  values.
+Technically speaking, variables and constants are names or identifiers or aliases to locations in memory where we've stored values.
 
 When the JavaScript interpreter executes or runs a program, we can ask it at runtime to store a value by a name we provide, and by this, we can look up this value by its name to use at a later time.
 
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Values,_variables,_and_literals" target="_blank">From the Mozilla developer docs:</a>
+
+> A JavaScript identifier must start with a letter, underscore (_), or dollar sign ($); subsequent characters can also be digits (0-9). Because JavaScript is case sensitive, letters include the characters "A" through "Z" (uppercase) and the characters "a" through "z" (lowercase).
 Variables are so called because we can change the values to which they point.  By contrast, the value of a constant can never change once assigned.
+
+####Variables verses Constants
 
 Contextually, you will come to understand when to use either a variable or constant.  For example, while a person's birth date is constant, their age is not:
 
@@ -46,7 +51,7 @@ money -= 1.00;
 console.log(money); // prints 9
 ```
 
-When we create variables, we use the **var** keyword to denote we are creating a variable, and often we assign a value to it at declaration, but not always, we may also declare the variable but not initialize it with any value, which means the container is created, but has no value, that is, it is undefined:
+When we create variables, we use the **var** keyword to denote we are creating a variable, and often we assign a value to it at declaration, but not always, we may also declare the variable but not initialize it with any value, which means the identifier is created, but has no value, that is, it is `undefined`:
 
 ```javascript
 var money;
@@ -90,9 +95,9 @@ Constants are forever, while in scope!
 
 Beginning with JavaScript 1.7, the _let_ keyword allows us to declare a block scope local variable, optionally initializing it to a value. Used inside a block, _let_ limits the variable's scope to that block. <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let" target="_blank">See more on using the let here...</a>
 
-###Point to Any Type
+###Any Type of Value
 
-Variables and constants can hold any type value, or any type of data - <a href="http://www.w3schools.com/js/js_datatypes.asp" target="_blank">the possible datatypes in JavaScript</a> are:
+Variables and constants can alias any type value, or any type of data - <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Data_types" target="_blank">the possible datatypes in JavaScript</a> are:
 
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String" target="_blank">String</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number" target="_blank">Number</a>
@@ -101,7 +106,7 @@ Variables and constants can hold any type value, or any type of data - <a href="
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array" target="_blank">Array</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object" target="_blank">Object</a>
 
-And while we're at it, variables and constants can also point to these types:
+And while we're at it, variables and constants can also alias these types:
 
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function" target="_blank">Function</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp" target="_blank">RegEx</a>
