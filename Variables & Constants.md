@@ -132,6 +132,13 @@ Variables and constants can alias any type value, or any type of data - <a href=
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array" target="_blank">Array</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object" target="_blank">Object</a>
 
+And while we're at it, variables and constants can also alias these types:
+
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function" target="_blank">Function</a>
+* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp" target="_blank">RegEx</a>
+
+Variables and constants can also point to custom objects that _you_ create!
+
 ###The Emptiness of Null, the Huh? of Undefined, and the Nagn-ahh of NaN
 
 There's few special types you should be aware of that exist to signify non-existence:
@@ -158,14 +165,9 @@ And also, we have <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScri
 console.log((Math.sqrt(-1))) // prints NaN
 ````
 
-And while we're at it, variables and constants can also alias these types:
+###The Dynamic Nature of JavaScript
 
-* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function" target="_blank">Function</a>
-* <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp" target="_blank">RegEx</a>
-
-Variables and constants can also point to custom objects that YOU create!
-
-Finally, note that JavaScript is a <a href="http://en.wikipedia.org/wiki/Dynamic_programming_language" target="_blank">dynamic language</a> and by default not statically typed, lacking compile-time ensurance of type safety preventing type conversion errors:
+Finally, note that JavaScript is a <a href="http://en.wikipedia.org/wiki/Dynamic_programming_language" target="_blank">dynamic language</a>.  This means you can do some pretty flexible things at run time, like assign a String to a variable that was already initialized to a Number.  The dynamic nature of the language means you have to pay attention a little bit more too, because in not not being statically typed, JavaScript is lacking compile-time assurance of type safety preventing type conversion errors:
 
 > "...static typing means that programs are checked before being executed, and a program might be rejected before it starts. Dynamic typing means that the types of values are checked during execution, and a poorly typed operation might cause the program to halt or otherwise signal an error at run time. A primary reason for static typing is to rule out programs that might have such "dynamic type errors". - [Norman Ramsey](http://stackoverflow.com/questions/2690544/what-is-the-difference-between-a-strongly-typed-language-and-a-statically-typed)
 
