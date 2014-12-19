@@ -22,7 +22,7 @@ var
  */
 const BIRTH_PLACE = "Timbuktu";
 ```
-#### What are these variables and constant things anyway?
+### What are these variables and constant things anyway?
 
 Variables and constants represent the basic building blocks of applications - they are all the _things_ we create and keep in memory, short term or long term, so we can use them in our application.
 
@@ -30,7 +30,7 @@ When the JavaScript interpreter executes or runs a program, we can ask it at run
 
 Technically speaking, variables and constants are names or identifiers or aliases to locations in memory where we've stored values.
 
-#### The Keywords _var_ and _const_
+### The Keywords _var_ and _const_
 
 We create variables and constants using the `var` or `const` keyword, followed by the name, or _alias_ we want to use to reference the variable or constant, and optionally we can also initialize the variable or constant to a value:
 
@@ -48,7 +48,7 @@ By convention, we name variables using camelcase, where there is not spaces betw
 var thisIsCamelCase = 'camel case';
 ````
 
-####Variables verses Constants
+###Variables verses Constants
 
 Contextually, you will come to understand when to use either a variable or constant.  For example, while a person's birth date is constant, their age is not:
 
@@ -132,6 +132,8 @@ Variables and constants can alias any type value, or any type of data - <a href=
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array" target="_blank">Array</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object" target="_blank">Object</a>
 
+###The Emptiness of Null, the Huh? of Undefined, and the Nagn-ahh of NaN
+
 There's few special types you should be aware of that exist to signify non-existence:
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/null" target="_blank">`null`</a>, which signifies the value _nothing_.  Often, there's a need to check if a value exists, and for this we compare a variable to `null`, as in:
@@ -140,6 +142,7 @@ There's few special types you should be aware of that exist to signify non-exist
 if (data !== null) {
   // we know the data exists, so let's do something with the data //
 }
+````
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined" target="_blank">`undefined`</a> occurs when a name (the _id_ or _alias_) for a variable or constant was created, but the variable or constant was not initialized to any value.
 
@@ -168,13 +171,13 @@ Finally, note that JavaScript is a <a href="http://en.wikipedia.org/wiki/Dynamic
 
 What this means is that we can, for example, assign a the value variable to be a String and later assign to the same variable a value of a different type, like a Boolean, and the program will not crash:
 
-```javascript
+````javascript
 var something = "It's a String";
 console.log(something); // prints "It's a String"
 
 something = true;
 console.log(something); // prints true
-```
+````
 
 This means, of course, that you must know what you're assigning to your variables such that you don't experience unexpected results.  Be vigilant!
 
