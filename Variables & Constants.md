@@ -22,12 +22,15 @@ var
  */
 const BIRTH_PLACE = "Timbuktu";
 ```
+#### What are these variables and constant things anyway?
 
-Technically speaking, variables and constants are names or identifiers or aliases to locations in memory where we've stored values.
+Variables and constants represent the basic building blocks of applications - they are all the _things_ we create and keep in memory, short term or long term, so we can use them in our application.
 
 When the JavaScript interpreter executes or runs a program, we can ask it at runtime to store a value by a name we provide, and by this, we can look up this value by its name to use at a later time.
 
-#### var and const Keywords
+Technically speaking, variables and constants are names or identifiers or aliases to locations in memory where we've stored values.
+
+#### The Keywords _var_ and _const_
 
 We create variables and constants using the `var` or `const` keyword, followed by the name, or _alias_ we want to use to reference the variable or constant, and optionally we can also initialize the variable or constant to a value:
 
@@ -128,6 +131,29 @@ Variables and constants can alias any type value, or any type of data - <a href=
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date" target="_blank">Date</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array" target="_blank">Array</a>
 * <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object" target="_blank">Object</a>
+
+There's few special types you should be aware of that exist to signify non-existence:
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/null" target="_blank">`null`</a>, which signifies the value _nothing_.  Often, there's a need to check if a value exists, and for this we compare a variable to `null`, as in:
+
+````javascript
+if (data !== null) {
+  // we know the data exists, so let's do something with the data //
+}
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined" target="_blank">`undefined`</a> occurs when a name (the _id_ or _alias_) for a variable or constant was created, but the variable or constant was not initialized to any value.
+
+````javascript
+var name;
+console.log(name); // prints undefined
+}
+````
+
+And also, we have <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN" target="_blank">`NaN`</a>, which stands for _not a number_.  Some static or strongly typed languages will initialize numeric types that have not been given a value to `NaN`.  In JavaScript, the use of `NaN` is pretty rare, but the value will be returned by Math functions that fail:
+
+````javascript
+console.log((Math.sqrt(-1))) // prints NaN
+````
 
 And while we're at it, variables and constants can also alias these types:
 
