@@ -143,7 +143,7 @@ Variables and constants can also point to custom objects that _you_ create!
 
 There's few special types you should be aware of that exist to signify non-existence:
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/null" target="_blank">`null`</a>, which signifies the value _nothing_.  Often, there's a need to check if a value exists, and for this we compare a variable to `null`, as in:
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/null" target="_blank">`null`</a> signifies the value _nothing_.  Often, there's a need to check if a value exists, and for this we compare a variable to `null`, as in:
 
 ````javascript
 if (data !== null) {
