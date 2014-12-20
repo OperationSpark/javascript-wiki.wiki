@@ -27,7 +27,7 @@ const BIRTH_PLACE = "Timbuktu";
 
 - [Declaration](#declaration)
 - [What are these variables and constant things anyway?](#what-are-these-variables-and-constant-things-anyway)
-- [The Keywords _var_ and _const_](#the-keywords-_var_-and-_const_)
+- [The Keywords _var_ and _const_](#the-keywords-var-and-const)
 - [Variables verses Constants](#variables-verses-constants)
 - [Variables](#variables)
 - [Constants](#constants)
@@ -44,7 +44,7 @@ When the JavaScript interpreter executes or runs a program, we can ask it at run
 
 Technically speaking, variables and constants are names or identifiers or aliases to locations in memory where we've stored values.
 
-### The Keywords _var_ and _const_
+### The Keywords var and const
 
 We create variables and constants using the `var` or `const` keyword, followed by the name, or _alias_ we want to use to reference the variable or constant, and optionally we can also initialize the variable or constant to a value:
 
