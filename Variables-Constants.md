@@ -22,7 +22,21 @@ var
  */
 const BIRTH_PLACE = "Timbuktu";
 ```
-### What are these variables and constant things anyway?
+
+**Table of Contents**
+
+- [Declaration](#declaration)
+- [What are these variables and constant things anyway?](#what-are-these-variables-and-constant-things-anyway)
+- [The Keywords _var_ and _const_](#the-keywords-_var_-and-_const_)
+- [Variables verses Constants](#variables-verses-constants)
+- [Variables](#variables)
+- [Constants](#constants)
+- [let](#let)
+- [Any Type of Value](#any-type-of-value)
+- [The Emptiness of Null, the Huh? of Undefined, and the Nagn-ahh of NaN](#the-emptiness-of-null-the-huh-of-undefined-and-the-nagn-ahh-of-nan)
+- [The Dynamic Nature of JavaScript](#the-dynamic-nature-of-javascript)
+
+### What are these variables and constant things anyway
 
 Variables and constants represent the basic building blocks of applications - they are all the _things_ we create and keep in memory, short term or long term, so we can use them in our application.
 
@@ -48,7 +62,7 @@ By convention, we name variables using camelcase, where there is not spaces betw
 var thisIsCamelCase = 'camel case';
 ````
 
-###Variables verses Constants
+### Variables verses Constants
 
 Contextually, you will come to understand when to use either a variable or constant.  For example, while a person's birth date is constant, their age is not:
 
@@ -67,7 +81,7 @@ const GAME_LOBBY = 1;
 const GAME_PLAY = 2;
 ````
 
-###Variables
+### Variables
 
 Image I ask you, “Could you please hold this money in your pocket?”, and then I gave you some amount of money, which you place in your pocket.  In this example, “money” is the name of the variable, and the “amount of money” is the value of that variable.  Again, they are called variables because the value they point to can change, or vary - for example, if your pocket has a hole in it, the amount of money may not stay the same for very long.
 
@@ -96,7 +110,7 @@ console.log(total); // prints the total value of all items in the shoppingCart, 
 
 By initializing `total` to `0`, _if_ there's no items in the shoppingCart, the value of total will default to zero, and therefore be immediately usable without having to check if it's defined.  Use best practices where you can!
 
-###Constants
+### Constants
 
 When we create constants, we use the keyword _const_ and assign a value to it immediately:
 
@@ -117,7 +131,7 @@ console.log(BIRTH_PLACE); // prints Timbuktu
 
 Constants are forever, while in scope!
 
-###let
+### let
 
 Beginning with JavaScript 1.7, the _let_ keyword allows us to declare a block scope local variable, optionally initializing it to a value. Used inside a block, _let_ limits the variable's scope to that block. <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let" target="_blank">See more on using the let here...</a>
 
@@ -139,7 +153,7 @@ And while we're at it, variables and constants can also alias these types:
 
 Variables and constants can also point to custom objects that _you_ create!
 
-###The Emptiness of Null, the Huh? of Undefined, and the Nagn-ahh of NaN
+### The Emptiness of Null, the Huh? of Undefined, and the Nagn-ahh of NaN
 
 There's few special types you should be aware of that exist to signify non-existence:
 
@@ -165,7 +179,7 @@ And also, we have <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScri
 console.log((Math.sqrt(-1))) // prints NaN
 ````
 
-###The Dynamic Nature of JavaScript
+### The Dynamic Nature of JavaScript
 
 Finally, note that JavaScript is a <a href="http://en.wikipedia.org/wiki/Dynamic_programming_language" target="_blank">dynamic language</a>.  This means you can do some pretty flexible things at run time, like assign a String to a variable that was already initialized to a Number.  The dynamic nature of the language means you have to pay attention a little bit more too, because in not not being statically typed, JavaScript is lacking compile-time assurance of type safety preventing type conversion errors:
 
