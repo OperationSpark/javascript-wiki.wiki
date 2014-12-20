@@ -1,6 +1,6 @@
 [Home](/OperationSpark/javascript-wiki/wiki)
 
-### Javascript
+### JavaScript
 
 [All Things Strings](/OperationSpark/javascript-wiki/wiki/All-Things-Strings)
 
@@ -32,7 +32,7 @@
 
 [Try Catch](/OperationSpark/javascript-wiki/wiki/Try-Catch)
 
-[Variables & Constants](/OperationSpark/javascript-wiki/wiki/Variables-&-Constants)
+[Variables & Constants](/OperationSpark/javascript-wiki/wiki/Variables-Constants)
 
 [WritingApps](/OperationSpark/javascript-wiki/wiki/WritingApps)
 
@@ -48,7 +48,7 @@
 
 [Networking Basics](/OperationSpark/javascript-wiki/wiki/Networking-Basics)
 
-### Front end
+### Front End
 
 [Design Intro](/OperationSpark/javascript-wiki/wiki/Design-Intro)
 
