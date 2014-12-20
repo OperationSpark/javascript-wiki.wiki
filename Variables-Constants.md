@@ -66,16 +66,20 @@ By convention, we name variables using camelcase, where there is not spaces betw
 var thisIsCamelCase = 'camel case';
 ````
 
+By convention, we name constants using all UPPERCASE, separating words by _ underscores:
+
+````javascript
+const GAME_OVER = new GameOver();
+````
+
 ### Variables verses Constants
 
 Contextually, you will come to understand when to use either a variable or constant.  For example, while a person's birth date is constant, their age is not:
 
-```javascript
+````javascript
 const BIRTH_DATE = new Date(1987, 03, 07);
 var age = 27;
-```
-
-By convention, we name constants using all uppercase, separating words by _ underscores.
+````
 
 You might, for example, want to use constants to list immutable objects, that is, things that will never change, like the states in your application:
 
@@ -89,28 +93,28 @@ const GAME_PLAY = 2;
 
 Image I ask you, “Could you please hold this money in your pocket?”, and then I gave you some amount of money, which you place in your pocket.  In this example, “money” is the name of the variable, and the “amount of money” is the value of that variable.  Again, they are called variables because the value they point to can change, or vary - for example, if your pocket has a hole in it, the amount of money may not stay the same for very long.
 
-```javascript
+````javascript
 var money = 10.00;
 money -= 1.00;
 console.log(money); // prints 9
-```
+````
 
 When we create variables, we use the **var** keyword to denote we are creating a variable, and often we assign a value to it at declaration, but not always, we may also declare the variable but not initialize it with any value, which means the identifier is created, but has no value, that is, it is `undefined`:
 
-```javascript
+````javascript
 var money;
 console.log(money); // prints undefined
-```
+````
 
 As best practice, it is often better to initialize variables at declaration, if you can.  Consider this example:
 
-```javascript
+````javascript
 var total = 0;
 for (index in shoppingCart) {
 	total += shoppingCart[index].total;
 }
 console.log(total); // prints the total value of all items in the shoppingCart, and if none, prints 0
-```
+````
 
 By initializing `total` to `0`, _if_ there's no items in the shoppingCart, the value of total will default to zero, and therefore be immediately usable without having to check if it's defined.  Use best practices where you can!
 
@@ -118,20 +122,20 @@ By initializing `total` to `0`, _if_ there's no items in the shoppingCart, the v
 
 When we create constants, we use the keyword _const_ and assign a value to it immediately:
 
-```javascript
+````javascript
 const BIRTH_PLACE = "Timbuktu";
 console.log(BIRTH_PLACE); // prints Timbuktu
-```
+````
 
 In the Node REPL, after initializing the constant birthPlace, if you tried to change the value, nothing would happen because once set, the value of a constant cannot change:
 
-```javascript
+````javascript
 const BIRTH_PLACE = "Timbuktu";
 console.log(BIRTH_PLACE); // prints Timbuktu
 
 BIRTH_PLACE = "North Bay";
 console.log(BIRTH_PLACE); // prints Timbuktu
-```
+````
 
 Constants are forever, while in scope!
 
