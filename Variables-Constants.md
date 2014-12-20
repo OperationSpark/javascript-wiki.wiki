@@ -28,6 +28,7 @@ const BIRTH_PLACE = "Timbuktu";
 - [Declaration](#declaration)
 - [What are these variables and constant things anyway?](#what-are-these-variables-and-constant-things-anyway)
 - [The Keywords _var_ and _const_](#the-keywords-var-and-const)
+- [Valid Names for Variables and Constants](#valid-names-for-variables-and-constants)
 - [Variables verses Constants](#variables-verses-constants)
 - [Variables](#variables)
 - [Constants](#constants)
@@ -51,6 +52,9 @@ We create variables and constants using the `var` or `const` keyword, followed b
 ````javascript
 var nameFirst = "John";
 ````
+
+### Valid Names for Variables and Constants
+
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Values,_variables,_and_literals" target="_blank">From the Mozilla developer docs:</a>
 
 > A JavaScript identifier must start with a letter, underscore (_), or dollar sign ($); subsequent characters can also be digits (0-9). Because JavaScript is case sensitive, letters include the characters "A" through "Z" (uppercase) and the characters "a" through "z" (lowercase).
