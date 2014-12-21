@@ -25,6 +25,7 @@ const BIRTH_PLACE = "Timbuktu";
 
 **Table of Contents**
 
+- [Code & Quiz](#code-and-quiz)
 - [Declaration](#declaration)
 - [What Are These Variables and Constant Things Anyway?](#what-are-these-variable-and-constant-things-anyway)
 - [The Keywords _var_ and _const_](#the-keywords-var-and-const)
@@ -36,6 +37,8 @@ const BIRTH_PLACE = "Timbuktu";
 - [Any Type of Value](#any-type-of-value)
 - [The Emptiness of Null, the Huh? of Undefined, and the Nagn-ahh of NaN](#the-emptiness-of-null-the-huh-of-undefined-and-the-nagn-ahh-of-nan)
 - [The Dynamic Nature of JavaScript](#the-dynamic-nature-of-javascript)
+
+### Code and Quiz
 
 <a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
 
