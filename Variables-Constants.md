@@ -13,9 +13,9 @@ var name = "John";
  * or within one statement, declare multiple variables
  */ 
 var
-	nameFirst = "Jack",
-	nameLast = "Jones"
-	;
+    nameFirst = "Jack",
+    nameLast = "Jones"
+    ;
 
 /*
  * declare a constant, the value of which cannot be changed
@@ -37,6 +37,9 @@ const BIRTH_PLACE = "Timbuktu";
 - [let](#let)
 - [Any Type of Value](#any-type-of-value)
 - [The Emptiness of Null, the Huh? of Undefined, and the Nagn-ahh of NaN](#the-emptiness-of-null-the-huh-of-undefined-and-the-nagn-ahh-of-nan)
+ - [Null](#null)
+ - [Undefined](#undefined)
+ - [NaN](#nan)
 - [The Dynamic Nature of JavaScript](#the-dynamic-nature-of-javascript)
 
 ### Code and Quiz
@@ -122,8 +125,8 @@ You'll come to know patterns where _not_ immediately initializing a variable may
 ````javascript
 var person;
 for (var i = 0; i < people.length; i++) {
-	person = people[i];
-	// do a lot of stuff with the current person in the people Array //
+    person = people[i];
+    // do a lot of stuff with the current person in the people Array //
 }
 ````
 
@@ -166,7 +169,7 @@ As best practice, it is often better to initialize variables at declaration, if 
 ````javascript
 var total = 0;
 for (index in shoppingCart) {
-	total += shoppingCart[index].total;
+    total += shoppingCart[index].total;
 }
 console.log(total); // prints the total value of all items in the shoppingCart, and if none, prints 0
 ````
@@ -220,21 +223,42 @@ Variables and constants can also point to custom objects that _you_ create!
 
 There's few special types you should be aware of that exist to signify non-existence:
 
+#### Null
+
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/null" target="_blank">`null`</a> signifies the value _nothing_.  Often, there's a need to check if a value exists, and for this we compare a variable to `null`, as in:
 
 ````javascript
-if (data !== null) {
-  // we know the data exists, so let's do something with the data //
+if (user !== null) {
+  // we know the user exists, so let's do something with the user //
 }
 ````
+
+Once a variable has a value, that is, is initialized, we can _nullify_ or decommission the variable by assigning it to `null`.  We may want to do this in an application at the point that our variable should no longer be usable:
+
+````javascript
+function logout(user) {
+    facebook.logout(user, function(response) {
+        if (response.status === 'success') {
+            user = null;
+        } else {
+            console.log('Trouble in paradise!  We were unable to logout for user with id %s', user.id);
+        }
+    }); 
+}
+````
+
+Above in this hypothetical example, we _nullify_ the `user` Object upon successfully logging out of Facebook.
+
+#### Undefined
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined" target="_blank">`undefined`</a> occurs when a name (the _id_ or _alias_) for a variable or constant was created, but the variable or constant was not initialized to any value.
 
 ````javascript
 var name;
 console.log(name); // prints undefined
-}
 ````
+
+#### NaN
 
 And also, we have <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN" target="_blank">`NaN`</a>, which stands for _not a number_.  Some static or strongly typed languages will initialize numeric types that have not been given a value to `NaN`.  In JavaScript, the use of `NaN` is pretty rare, but the value will be returned by Math functions that fail:
 
