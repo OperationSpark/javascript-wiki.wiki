@@ -52,6 +52,8 @@ When the JavaScript interpreter executes or runs a program, we can ask it at run
 
 Technically speaking, variables and constants are names or identifiers or aliases to locations in memory where we've stored values.
 
+Variables are so called because we can change the values to which they point.  By contrast, the value of a constant can never change once assigned.
+
 ### The Keywords var and const
 
 We create variables and constants using the `var` or `const` keyword, followed by the name, or _alias_ we want to use to reference the variable or constant, and optionally we can also initialize the variable or constant to a value:
@@ -75,7 +77,8 @@ console.log(nameFirst); // prints the value, undefined
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Values,_variables,_and_literals" target="_blank">From the Mozilla developer docs:</a>
 
 > A JavaScript identifier must start with a letter, underscore (_), or dollar sign ($); subsequent characters can also be digits (0-9). Because JavaScript is case sensitive, letters include the characters "A" through "Z" (uppercase) and the characters "a" through "z" (lowercase).
-Variables are so called because we can change the values to which they point.  By contrast, the value of a constant can never change once assigned.
+
+Strickly speaking, there can be _no_ spaces between the words in the name of a variable or constant!
 
 By convention, we name variables using camelcase, where there is not spaces between words in the name, and the first letter of the variable name is lowercase, and each subsequent word in the name starts with an uppercase letter:
 
