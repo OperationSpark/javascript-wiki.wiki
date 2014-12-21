@@ -58,7 +58,17 @@ We create variables and constants using the `var` or `const` keyword, followed b
 
 ````javascript
 var nameFirst = "John";
+console.log(nameFirst); // prints the String value, "John"
 ````
+
+We don't have to initialize a variable to a value, we could merely declare the alias, leaving its value `undefined`:
+
+````javascript
+var nameFirst;
+console.log(nameFirst); // prints the value, undefined
+````
+
+`undefined` is a special value to signify the variable name has been registered (in the above case, `nameFirst`), but the variable has yet to be assigned a value.
 
 ### Valid Names for Variables and Constants
 
