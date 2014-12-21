@@ -30,6 +30,7 @@ const BIRTH_PLACE = "Timbuktu";
 - [What Are These Variables and Constant Things Anyway?](#what-are-these-variable-and-constant-things-anyway)
 - [The Keywords _var_ and _const_](#the-keywords-var-and-const)
 - [Valid Names for Variables and Constants](#valid-names-for-variables-and-constants)
+- [Declaration verses Initialization](#declaration-verses-initialization)
 - [Variables verses Constants](#variables-verses-constants)
 - [Variables](#variables)
 - [Constants](#constants)
@@ -90,6 +91,40 @@ By convention, we name constants using all UPPERCASE, separating words by _ unde
 
 ````javascript
 const GAME_OVER = new GameOver();
+````
+
+### Declaration verses Initialization
+
+Quite factually, there is a difference between _declaring_ a variable or constant and _initializing_ one.  Declaring really just means we're asking the interpreter to register a variable or constant by its name (or, to use other terms, by its identifier or alias):
+
+````javascript
+var myVariable;
+````
+
+Above, we're simply declaring the variable `myVariable`.  After declaration, the interpreter will know about our variable, but the value of the variable at this stage will be `undefined`:
+
+````javascript
+var myVariable;
+console.log(myVariable); // prints undefined
+````
+
+Initializing a variable or constant is done by simply assigning to it a value using the _assignment_ operator, a singular "equals" character, `=` :
+
+````javascript
+var myVariable = "My Value";
+var myConstant = "My Constant";
+````
+
+While in some cases, non-strict mode execution, you could declare a constant without initializing it, in strict mode, you'd trip an error.  Given this and the nature of constants, it's best to always initialize constants at declaration time.
+
+You'll come to know patterns where _not_ immediately initializing a variable may provide more clarity.  For example, you might see this pattern before entering a loop wherein you'll assign a value to variable to work with its API inside the loop.  Each iteration of the loop will reassign the value of that variable to the next element in the list on which you're looping:
+
+````javascript
+var person;
+for (var i = 0; i < people.length; i++) {
+	person = people[i];
+	// do a lot of stuff with the current person in the people Array //
+}
 ````
 
 ### Variables verses Constants
