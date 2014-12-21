@@ -101,14 +101,14 @@ Quite factually, there is a difference between _declaring_ a variable or constan
 var myVariable;
 ````
 
-Above, we're simply declaring the variable `myVariable`.  After declaration, the interpreter will know about our variable, but the value of the variable at this stage will be `undefined`:
+Above, we're simply **declaring** the variable `myVariable`.  After declaration, the interpreter will know about our variable, but the value of the variable at this stage will be `undefined`:
 
 ````javascript
 var myVariable;
 console.log(myVariable); // prints undefined
 ````
 
-Initializing a variable or constant is done by simply assigning to it a value using the _assignment_ operator, a singular "equals" character, `=` :
+**Initializing** a variable or constant is done by simply assigning to it a value using the _assignment_ operator, a singular "equals" character, `=` :
 
 ````javascript
 var myVariable = "My Value";
