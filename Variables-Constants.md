@@ -26,7 +26,7 @@ const BIRTH_PLACE = "Timbuktu";
 **Table of Contents**
 
 - [Declaration](#declaration)
-- [What are these variables and constant things anyway?](#what-are-these-variables-and-constant-things-anyway)
+- [What Are These Variables and Constant Things Anyway?](#what-are-these-variable-and-constant-things-anyway)
 - [The Keywords _var_ and _const_](#the-keywords-var-and-const)
 - [Valid Names for Variables and Constants](#valid-names-for-variables-and-constants)
 - [Variables verses Constants](#variables-verses-constants)
@@ -37,7 +37,11 @@ const BIRTH_PLACE = "Timbuktu";
 - [The Emptiness of Null, the Huh? of Undefined, and the Nagn-ahh of NaN](#the-emptiness-of-null-the-huh-of-undefined-and-the-nagn-ahh-of-nan)
 - [The Dynamic Nature of JavaScript](#the-dynamic-nature-of-javascript)
 
-### What are these variables and constant things anyway
+<a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+
+<a href="https://docs.google.com/forms/d/1hV_VWLJDcxHBpzSd63q0WzjrkYI19V9Xz7X8Zh2A8kI/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
+
+### What Are These Variable and Constant Things Anyway
 
 Variables and constants represent the basic building blocks of applications - they are all the _things_ we create and keep in memory, short term or long term, so we can use them in our application.
 
