@@ -272,7 +272,7 @@ doSomething();  // see notes inside doSomething()...
 console.log(x); // prints 2
 console.log(y); // throws a ReferenceError: y is not defined
 ```
-In this example, x is visible inside the function doSomething when it is exeecuted, but why, which is declared and initialized inside the function doSomthing, is not visible outside of the function doSomething.
+In this example, `x` is visible inside the function `doSomething()` when it is executed, but the variable y, which is declared and initialized inside the function `doSomething()`, is not visible outside of the function `doSomething()`.
 
 
 &copy; 2014-2015 Operation Spark
