@@ -1,6 +1,6 @@
-### Variables & Constants
+## Variables & Constants
 
-#### Declaration
+### Syntax
 
 ```javascript
 /*
@@ -26,7 +26,7 @@ const BIRTH_PLACE = "Timbuktu";
 **Table of Contents**
 
 - [Code & Quiz](#code-and-quiz)
-- [Declaration](#declaration)
+- [Syntax](#syntax)
 - [What Are These Variables and Constant Things Anyway?](#what-are-these-variable-and-constant-things-anyway)
 - [The Keywords _var_ and _const_](#the-keywords-var-and-const)
 - [Valid Names for Variables and Constants](#valid-names-for-variables-and-constants)
