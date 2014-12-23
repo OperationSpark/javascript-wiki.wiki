@@ -42,7 +42,7 @@ const BIRTH_PLACE = "Timbuktu";
 
 ### Code and Quiz
 
-<a href="" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+<a href="https://github.com/OperationSpark/variables-and-constants/blob/master/README.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
 
 <a href="https://docs.google.com/forms/d/1hV_VWLJDcxHBpzSd63q0WzjrkYI19V9Xz7X8Zh2A8kI/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
 
