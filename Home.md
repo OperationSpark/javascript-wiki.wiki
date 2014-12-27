@@ -23,7 +23,7 @@ Here's some topics we think you should peruse:
 * [console.log()](https://github.com/OperationSpark/javascript-wiki/wiki/ConsoleLog)
 * [Debugging](https://github.com/OperationSpark/javascript-wiki/wiki/Debugging)
 * [Objects](https://github.com/OperationSpark/javascript-wiki/wiki/Objects)
-* [Variables & Constants](https://github.com/OperationSpark/javascript-wiki/wiki/Variables-Constants)
+* [Variables & Constants](https://github.com/OperationSpark/javascript-wiki/wiki/Variables-and-Constants)
 * [Datatypes](https://github.com/OperationSpark/javascript-wiki/wiki/Datatypes)
 * [Functions](https://github.com/OperationSpark/javascript-wiki/wiki/Functions)
 * [Control-Flow](https://github.com/OperationSpark/javascript-wiki/wiki/Control-Flow)

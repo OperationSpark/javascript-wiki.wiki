@@ -32,7 +32,7 @@
 
 [Try Catch](/OperationSpark/javascript-wiki/wiki/Try-Catch)
 
-[Variables & Constants](/OperationSpark/javascript-wiki/wiki/Variables-Constants)
+[Variables & Constants](/OperationSpark/javascript-wiki/wiki/Variables-and-Constants)
 
 [WritingApps](/OperationSpark/javascript-wiki/wiki/WritingApps)
 
