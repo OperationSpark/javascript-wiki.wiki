@@ -44,7 +44,7 @@ There are three main components of the the Cloud 9 IDE which you should be looki
 
 The text editor is where you'll spend most of your time. There are many features of the text editor that help speed up code creation. 
 
-<img src="https://github.com/OperationSpark/javascript-wiki/blob/master/images/language-c9.png">
+<img src="https://github.com/OperationSpark/javascript-wiki/blob/master/images/language-C9.png">
 You can choose which language you're using in the bottom right of the text editor so that it can format your code properly. To do that, click the word
 **Text** and select the language you're working in. You can also set the default tab size by clicking **Spaces**. Finally, you can increase or decrease the font 
 size by clicking on the **Gear icon**. 
