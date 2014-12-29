@@ -161,7 +161,7 @@ a different way using CSS. By default a table won't have any borders around the 
     </tr>
 </table>
 
-<a href="https://github.com/OperationSpark/logging/blob/master/More-HTML.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+<a href="https://github.com/OperationSpark/teacher-training-curriculum/blob/master/More-HTML.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
 
 
 <a href="https://docs.google.com/forms/d/1w5_oDFD64REnUShfrmyoW8F466X-zPHIwwY6wQ3BM7o/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
