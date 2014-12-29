@@ -27,10 +27,6 @@ Actual link:
 
 <a href="http://www.google.com">This is a link to Google</a>
 
-#### Step 1
-
-Open Lesson3.html, create an HTML page, and create a text link to Facebook. Save the page and view your link.
-
 **Two types of URLs:**
 
 Absolute URLs use the full web address such as `http://www.example.com/path/to/file` and are used when linking to external websites.
@@ -38,6 +34,7 @@ Absolute URLs use the full web address such as `http://www.example.com/path/to/f
 Relative URLs use just the path to a page or file and omit the first part such as `path/to/file`. Relative URLs are used to link to other pages
 within your website. There is no need to include the full path to your website in a link that is to another part of your website because
 you're already on it. 
+
 
 ### Images
 The image element in HTML is one of the few with no closing tag because there is nothing to wrap the tags around. 
@@ -49,20 +46,6 @@ The image element in HTML is one of the few with no closing tag because there is
 There are two attributes here: src and alt. The **src** attribute is the source, or the location, of the image which comes in the form of a URL. The **alt** attribute is what will be displayed if for some reason the 
 image isn't available or someone is using a screen reader. 
 
-#### Step 2 
-Create an image with HTML
-
-* In Lesson3.html create an image with HTML. 
-* Find an image you like on Wikipedia. 
-* Right click on the image and click "Copy Image URL" to get the URL. 
-* Save the file and view your image. 
-
-#### Step 3 
-Create an image **link** with HTML
-
-* Create a link like you did in Step 1
-* Instead of putting text inside that link, insert an image like the one you made in Step 2
-* Save the file and click on your image link!
 
 ### Lists
 HTML lists are found all over the web. There's one directly above in Step 3. There are two types of lists: **unordered** and **ordered**.
@@ -184,6 +167,8 @@ a different way using CSS. By default a table won't have any borders around the 
         <td>3</td>
     </tr>
 </table>
+
+<a href="https://github.com/OperationSpark/logging/blob/master/More-HTML.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
 
 
 <a href="https://docs.google.com/forms/d/1w5_oDFD64REnUShfrmyoW8F466X-zPHIwwY6wQ3BM7o/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
