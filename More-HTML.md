@@ -86,13 +86,6 @@ Ordered list:
     <li>Banana</li>
 </ol>
 
-#### Step 4
-
-* Choose some items that would normally go in a list together.
-* Create two lists in Lesson3.html like the examples above. 
-* Save your work and view the lists. Notice how the lists are indented. 
-
-
 ### Tables
 Tables are as old as the web, and prior to the advancement of CSS, were used to handle a lot of formatting and alignment on websites. Today tables
 are mostly used to display what they should be...tabular data. 
