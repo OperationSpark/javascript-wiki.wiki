@@ -38,7 +38,7 @@ HTML tags almost always come in pairs where they envelope content. The beginning
 <h1>This is some content</h1>
 ```
 
-<a href="https://github.com/OperationSpark/teacher-training-curriculum/blob/master/Lesson1.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
+<a href="https://github.com/OperationSpark/teacher-training-curriculum/blob/master/HTML.md" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-code.png" alt="Code a little"></a>
 
 <a href="https://docs.google.com/forms/d/1XrMSTU5s7BAAWdwz5OY-Ec7POjGo4_W7sf7mMmfPa40/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
 
