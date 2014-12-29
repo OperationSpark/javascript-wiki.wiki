@@ -81,8 +81,6 @@ Graphic design is a much older practice rooted in creating designs that are mean
 like Illustrator and Photoshop. Web designers deal more so with how a design will work in the context of the web, how realistic is may be in regard to usability, and are more likely to work on
 the coding side of things with HTML and CSS. Graphic designers are often responsible for creation of assets like the logo, icons, and various marketing material. 
 
-## Post-class questions
-#### What is the relationship between user experience and user interface?
-#### Tell us about a product or company with great a UX and one with bad a UX.
-#### How does the color red make people feel?
-#### Explain the difference between web design and graphic design.
+
+
+<a href="https://docs.google.com/forms/d/1E9erNBKSPq2K8iih8O8--Bh--5EbCFkPe3qV5Sv1QcY/viewform?usp=send_form" target="_blank"><img src="https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/btn-quiz.png" alt="Take the quiz"></a>
