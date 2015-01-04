@@ -26,7 +26,7 @@ Here's some topics we think you should peruse:
 * [Variables & Constants](https://github.com/OperationSpark/javascript-wiki/wiki/Variables-and-Constants)
 * [Datatypes](https://github.com/OperationSpark/javascript-wiki/wiki/Datatypes)
 * [Functions](https://github.com/OperationSpark/javascript-wiki/wiki/Functions)
-* [Control-Flow](https://github.com/OperationSpark/javascript-wiki/wiki/Control-Flow)
+* [Conditional Statements](https://github.com/OperationSpark/javascript-wiki/wiki/Conditional-Statements)
 * [Loops](https://github.com/OperationSpark/javascript-wiki/wiki/Loops)
 * [All Things Strings](https://github.com/OperationSpark/javascript-wiki/wiki/All-Things-Strings)
 * [Exceptions](https://github.com/OperationSpark/javascript-wiki/wiki/Exceptions)

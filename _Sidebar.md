@@ -6,7 +6,7 @@
 
 [ConsoleLog](/OperationSpark/javascript-wiki/wiki/ConsoleLog)
 
-[Control Flow](/OperationSpark/javascript-wiki/wiki/Control-Flow)
+[Conditional Statements](/OperationSpark/javascript-wiki/wiki/Conditional-Statements)
 
 [Datatypes](/OperationSpark/javascript-wiki/wiki/Datatypes)
 
