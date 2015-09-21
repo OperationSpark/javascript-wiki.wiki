@@ -21,7 +21,8 @@ But, that doesn't have any data, just a name! Correct! Let's give `sheena` some 
 
 It is very common to combine these two steps into one like so:
 ```JS
-// Try to answer, what are the 4 parts of this variable declaration and assignment called?
+// Try to answer, 
+// what are the 4 parts of this variable declaration and assignment called?
 // 1   2     3   4
 // ⇣   ⇣     ⇣   ⇣   
   var sheena = "a punk rocker";
@@ -73,7 +74,8 @@ You just **use their name**! Since **variables** are **assigned** to **data**, w
 ```JS
 // Here we create a variable an assign it to some text
 var drEvilLifeStory = "My father was a relentlessly self-improving boulangerie owner from Belgium with low grade narcolepsy and a penchant for buggery. My childhood was typical, summers in Rangoon, luge lessons. In the spring we'd make meat helmets."
-// Now we don't have to type that text anymore, we can just use the variable by name!
+// Now we don't have to type that text anymore, 
+// we can just use the variable by name!
 
 // Here we are using the text multiple times by just using the variable
 tellUsAboutYourself( drEvilLifeStory );
