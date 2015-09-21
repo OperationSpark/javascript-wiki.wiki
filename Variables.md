@@ -54,7 +54,7 @@ Here are some rules:
  - The **first** character **must** be a **letter** -or- **_** -or- **$**.
  - Any characters after that can also be **numbers**
 
-Here are some guidelines
+Here are some guidelines:
  - start your variable with a lowercase letter
  - use **camel case**
  - use descriptive but short names
