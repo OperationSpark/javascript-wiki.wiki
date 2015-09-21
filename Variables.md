@@ -56,7 +56,7 @@ Here are some rules:
 
 Here are some guidelines:
  - start your variable with a lowercase letter
- - use **camel case**
+ - use **[Camel Case](https://github.com/OperationSpark/javascript-wiki/wiki/Camel-Case)**
  - use descriptive but short names
 
 Some examples:
