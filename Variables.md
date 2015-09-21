@@ -69,6 +69,16 @@ var ___z___$504___ = "i'm a rediculous variable name";
 For those that want a visual description of valid variable names:<br>
 ![valid variable names](https://raw.githubusercontent.com/OperationSpark/javascript-wiki/master/images/valid-var-names.png)
 
+### IMPORTANT!
+Variable names are **case sensitive**! That means that lower case letters and uppercase letters are not interchangeable! For example:
+```JS
+// These two variables are not the same!
+//  ┌ This one starts with a lower case letter
+var halleBotStatus;
+//  ┌ This one starts with an upper case letter
+var HalleBotStatus;
+```
+
 ## How do I use variables?
 You just **use their name**! Since **variables** are **assigned** to **data**, when we use their **names** it's just like we're **typing out all the data**.
 ```JS
