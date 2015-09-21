@@ -34,7 +34,7 @@ This is called **reassignment** and we again use the **assignment operator**:
 //  Here we declare a variable and assign it to some data
 var clarkKent = "a mild mannered news reporter";
 
-// After a cry for help we, reassign the variable
+// After a cry for help we reassign the variable
 clarkKent = "the man of steel";
 ```
 
