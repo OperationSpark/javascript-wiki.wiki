@@ -39,7 +39,7 @@ clarkKent = "the man of steel";
 ```
 
 ## What kind of data can a variable be assigned to?
-Any kind of data!! In Javascript a **variable can be assigned to anything**.
+In Javascript a **variable can be assigned to any kind of data**!!
 ```JS
 var theEarthIsRound = true;
 var elephantsDont = ["swim", "drive", "wear pants"];
