@@ -6,7 +6,7 @@ That's it?!? **Yep!**
 Making variables is called **declaration** and it looks like this:
 ```JS
 // ┌ First we need var
-// ⇣   ┌ Then name
+// ⇣   ┌ Then a name
   var sheena;
 ```
 
