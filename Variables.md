@@ -54,6 +54,7 @@ Here are some rules:
  - A variable name must be **at least 1 character long**.
  - The **first** character **must** be a **letter** -or- **_** -or- **$**.
  - Any characters after that can also be **numbers**
+ - A variable name **cannot contain any spaces**!
 
 Here are some guidelines:
  - start your variable with a lowercase letter
