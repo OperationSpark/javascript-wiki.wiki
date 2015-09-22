@@ -63,6 +63,7 @@ Some examples:
 ```JS
 var x = "marks the spot";
 var batman2 = "the dark knight";
+var numberOfStudents = 9;
 var ___z___$504___ = "i'm a rediculous variable name";
 ```
 
