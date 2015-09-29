@@ -129,7 +129,7 @@ basic_number_matcher.test("-1234.abc") // false
 ```jS
 var a = null;
 a === null; //true
-typeof null === null; // false, this is a bug in the language, not your fault. :)
+typeof null === null; // false, language bug, you're not crazy. :)
 ``` 
 
 ## What are the Collection Datatypes?
