@@ -91,8 +91,38 @@ var person = {};
 person.name === undefined; // Also true
 ```
 
+## NaN
+[NaN Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN)
+
+`NaN` means **Not a Number**. Javascript gives us `NaN` when we **try to do math that doesn't make sense**. Like if we try to divide a number by a string, we get `NaN`. `NaN` is not equal to anything, not even itself. We have to test for `NaN` with `isNaN()`
+```JS
+13 / "spaghetti" // produces NaN
+NaN === NaN  // false
+NaN !== NaN  // True
+isNaN(NaN)   // True
+
+// Be Careful!!
+19847 / "" // Empty String converts to 0 so we get Infinity not NaN
+```
+
+## Regular Expressions
+[Regular Expression Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions?redirectlocale=en-US&redirectslug=JavaScript%2FGuide%2FRegular_Expressions)
+
+**Regular Expressions** are patterns used to search through and **match characters on strings**. For beginners they are difficult to use as they are an entire new language and way of thinking to learn on top of the learning you are already doing. Once you are comfortable enough to begin learning them they become an indispensable tool for getting the many jobs done quickly. And luckily Javascript's regular expressions have a syntax and behavior that is almost exactly the same to many other languages.
+```JS
+//                          ┌ Start of String
+//                          |    ┌ Maybe a Sign
+//                          |    |     ┌ At least one non zero digit
+//                          |    |     |  ┌ Zero or more digits
+//                          |    |     |  |      ┌ Maybe a decimal
+//                          ⇣    ⇣     ⇣  ⇣      ⇣┌ End of string
+var basic_number_matcher = /^[+-]?[1-9]+\d*(.\d+)?$/;
+basic_number_matcher.test("-1234.987") // true
+basic_number_matcher.test("something else") // false
+basic_number_matcher.test("-1234.abc) // false
+```
+
 ### Coming soon:
- - NaN
  - Regular Expressions
  - Null
 
