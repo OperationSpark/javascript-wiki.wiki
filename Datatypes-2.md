@@ -108,7 +108,7 @@ isNaN(NaN)   // True
 ## Regular Expressions
 [Regular Expression Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions?redirectlocale=en-US&redirectslug=JavaScript%2FGuide%2FRegular_Expressions)
 
-**Regular Expressions** are patterns used to search through and **match characters on strings**. For beginners they are difficult to use as they are an entire new language and way of thinking to learn on top of the learning you are already doing. Once you are comfortable enough to begin learning them they become an indispensable tool for getting the many jobs done quickly. And luckily Javascript's regular expressions have a syntax and behavior that is almost exactly the same to many other languages.
+**Regular Expressions** are patterns used to search through and **match characters on strings**. For beginners they are difficult to use as they are an entire new language and way of thinking to learn on top of the learning you are already doing. Once you are comfortable enough to begin learning them they become an indispensable tool for getting the many jobs done quickly. And luckily Javascript's regular expressions have a syntax and behavior that is almost exactly the same to many other languages. **Regular Expressions** are also known as **RegEx**s.
 ```JS
 //                          ┌ Start of String
 //                          |    ┌ Maybe a Sign
