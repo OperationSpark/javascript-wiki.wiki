@@ -119,12 +119,18 @@ isNaN(NaN)   // True
 var basic_number_matcher = /^[+-]?[1-9]+\d*(.\d+)?$/;
 basic_number_matcher.test("-1234.987") // true
 basic_number_matcher.test("something else") // false
-basic_number_matcher.test("-1234.abc) // false
+basic_number_matcher.test("-1234.abc") // false
 ```
 
-### Coming soon:
- - Regular Expressions
- - Null
+##Null
+[Null Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/null)
+
+**null** is a datatype very similar to `undefined`. The difference between `null` and `undefined` is mostly just that they are different words. `null` mostly is ever set by a programmer, every so often something built into the language will return `null` though. `null` can be used when you want to explicitly mark a variable as containing nothing though I honestly can't think of a good reason to ever use null. :) `null` is also associated with a bug in Javascript. `typeof null` is supposed to return `null`, but it returns `object`. This bug has to stay for historical reasons. My recommendation is to not use `null` but you will see others use it and must test for it. Luckily you can use `=== null` to test.
+```jS
+var a = null;
+a === null; //true
+typeof null === null; // false, this is a bug in the language, not your fault. :)
+``` 
 
 ## What are the Collection Datatypes?
 Coming Soon!
