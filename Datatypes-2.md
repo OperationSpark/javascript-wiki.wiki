@@ -74,7 +74,7 @@ True;
 ## Undefined
 [Undefined Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)
 
-In Javascript **undefined** means **no value**. Undefined can only ever be undefined. When we **declare a variable** but **don't assign it** it is **undefined**. When we **write a function** that has **no return value** the function returns **undefined**.
+In Javascript **undefined** means **no value**. When we **declare a variable** but **don't assign it** it is **undefined**. When we **write a function** that has **no return value** the function returns **undefined**.
 
 ```JS
 //   ┌ We declare a variable but don't assign it.
@@ -84,6 +84,10 @@ someVariable === undefined; // This is true
 //        ┌ This function doesn't return anything.
 function yay(){ 2 + 2; }
 yay() === undefined; // This is also true
+
+//   ┌ We declare a person variable and assign it an empty object.
+var person = {};
+person.name === undefined; // Also true
 ```
 
 ### Coming soon:
