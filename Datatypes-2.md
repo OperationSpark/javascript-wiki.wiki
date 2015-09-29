@@ -57,7 +57,7 @@ TODO: [Escape Sequences](https://developer.mozilla.org/en-US/docs/Web/JavaScript
 ### Boolean
 [Boolean Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
 
-A **Boolean** in programming is a piece of data that can either be **true** or **false** and nothing else. There are no other possible values for a Boolean! This is extremely useful as many **programming instructions** function simply by checking whether a **comparison** is **either true or false**. Such simplicity!
+A **Boolean** in programming is a piece of data that can either be **true** or **false** and nothing else. There are no other possible values for a Boolean! This is extremely useful as many **programming instructions** work simply by checking whether a **condition** is **either true or false**. Such simplicity!
 ```JS
 // Some valid Booleans
 true;
