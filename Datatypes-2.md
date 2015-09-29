@@ -87,6 +87,7 @@ yay() === undefined; // This is also true
 
 //   ┌ We declare a person variable and assign it an empty object.
 var person = {};
+//      ┌ Properties on that object that don't exist are undefined
 person.name === undefined; // Also true
 ```
 
