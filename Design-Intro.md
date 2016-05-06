@@ -24,7 +24,7 @@ Apple has even managed to make the unboxing of their products a great part of th
 
 #### Build things people love
 
-![Companies that people love](images/love.png)
+![Companies that people love](../images/love.png)
 
 
 ### User Stories
@@ -51,7 +51,7 @@ User stories are, you guessed it, heavily dependent on the characteristics and d
 The user interface is the space where interaction between humans and machines occurs. Humans should be able to easily control machines and receive feedback on the best way to proceed. Microwaves are very straightforward in their approach. You have a keypad to set the time, presets for certain types of food, start and stop buttons, and a display that primarily shows you the time left when something is cooking but also shows the time of day when the microwave is not in use. 
 
 
-![Microwave and TV remote](images/UIs.png)
+![Microwave and TV remote](./images/UIs.png)
 
 ## Wireframing
 Wireframes are like blueprints for websites. They show various screens that will eventually be developed into a useable application. Wireframes help show how an application will function and how to navigate through an application and don't typically make use of colors, graphics, or any styling. Wireframes can be made on a whiteboard, paper, or on the computer. 
