@@ -24,7 +24,7 @@ Apple has even managed to make the unboxing of their products a great part of th
 
 #### Build things people love
 
-![Companies that people love](/images/love.png)
+![Companies that people love](images/love.png)
 
 
 ### User Stories
@@ -51,7 +51,7 @@ User stories are, you guessed it, heavily dependent on the characteristics and d
 The user interface is the space where interaction between humans and machines occurs. Humans should be able to easily control machines and receive feedback on the best way to proceed. Microwaves are very straightforward in their approach. You have a keypad to set the time, presets for certain types of food, start and stop buttons, and a display that primarily shows you the time left when something is cooking but also shows the time of day when the microwave is not in use. 
 
 
-![Microwave and TV remote](/images/UIs.png)
+![Microwave and TV remote](images/UIs.png)
 
 ## Wireframing
 Wireframes are like blueprints for websites. They show various screens that will eventually be developed into a useable application. Wireframes help show how an application will function and how to navigate through an application and don't typically make use of colors, graphics, or any styling. Wireframes can be made on a whiteboard, paper, or on the computer. 
@@ -70,12 +70,12 @@ Colors are important. Different colors evoke different emotions, provide varying
 ## <span id="colors">Logos</span>
 A logo is the graphical mark used to represent your brand. Logos are either purely graphical, using just a symbol, purely text-based, or both. 
 
-![9 famous logos](/images/logos.png)
+![9 famous logos](images/logos.png)
 
 ## Icons
 Icons serve an important place in web design. They help users navigate without using text links and help enrich interfaces without taking up a lot of space. 
 
-![Icons are important](/images/icons.png)
+![Icons are important](images/icons.png)
 
 ## Graphic design
 Sometimes people think web design and graphic design are interchangeable or that if you're good at one you're automatically good at the other. While they do relate to one another in several ways that is not the case. 
@@ -91,11 +91,11 @@ the coding side of things with HTML and CSS. Graphic designers are often respons
 
 KISS is an acronym for "Keep it simple, stupid" as a design principle noted by the U.S. Navy in 1960. The KISS principle states that most systems work best if they are kept simple rather than made complicated; therefore simplicity should be a key goal in design and unnecessary complexity should be avoided. [Read more on that here](https://en.wikipedia.org/wiki/KISS_principle)
 
-![Keep it simple stupid](/images/KISS.png)
+![Keep it simple stupid](images/KISS.png)
 
 
  
 
-![Keep it simple with everything you do](/images/KISS-slideshow.png)
+![Keep it simple with everything you do](images/KISS-slideshow.png)
 
 Keeping it simple is harder than it seems. You're forced to think about what are the most essential elements to display to the user and how to best get them to do what you want. 
